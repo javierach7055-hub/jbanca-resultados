@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T23:34:41.960Z",
+  "updatedAt": "2026-11-28T23:36:33.418Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -1003,6 +1003,12 @@
       "drawTime": "19:30",
       "animalNum": "10",
       "animalName": "Tigre"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "19:30",
+      "animalNum": "96",
+      "animalName": "Caballito De Mar"
     }
   ]
 }
