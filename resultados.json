@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T20:04:38.361Z",
+  "updatedAt": "2026-11-28T20:06:39.104Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -703,6 +703,12 @@
       "drawTime": "16:00",
       "animalNum": "33",
       "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "16:00",
+      "animalNum": "15",
+      "animalName": "Zorro"
     }
   ]
 }
