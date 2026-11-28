@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T19:04:15.475Z",
+  "updatedAt": "2026-11-28T19:06:31.803Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -619,6 +619,18 @@
       "drawTime": "15:00",
       "animalNum": "47",
       "animalName": "Pavo Real"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "15:00",
+      "animalNum": "29",
+      "animalName": "Elefante"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "15:00",
+      "animalNum": "01",
+      "animalName": "Carnero"
     }
   ]
 }
