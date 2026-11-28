@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T18:32:31.966Z",
+  "updatedAt": "2026-11-28T18:34:34.157Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -589,6 +589,18 @@
       "drawTime": "14:15",
       "animalNum": "58",
       "animalName": "Hormiga"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "14:30",
+      "animalNum": "88",
+      "animalName": "Erizo De Mar"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "33",
+      "animalName": "Pescado"
     }
   ]
 }
