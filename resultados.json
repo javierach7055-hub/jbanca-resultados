@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T23:02:34.754Z",
+  "updatedAt": "2026-11-28T23:04:41.456Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -931,6 +931,12 @@
       "drawTime": "19:00",
       "animalNum": "22",
       "animalName": "Camello"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "19:00",
+      "animalNum": "28",
+      "animalName": "Zamuro"
     }
   ]
 }
