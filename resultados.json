@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T17:14:38.401Z",
+  "updatedAt": "2026-11-28T17:16:32.637Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -29,8 +29,8 @@
     {
       "lotteryId": "fruita_gana",
       "drawTime": "13:00",
-      "animalNum": "02",
-      "animalName": "GUAYABA"
+      "animalNum": "01",
+      "animalName": "CIRUELA"
     },
     {
       "lotteryId": "fruita_gana",
