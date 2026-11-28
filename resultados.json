@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T19:32:33.063Z",
+  "updatedAt": "2026-11-28T19:34:33.132Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -667,6 +667,12 @@
       "drawTime": "15:30",
       "animalNum": "20",
       "animalName": "Cochino"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "15:30",
+      "animalNum": "01",
+      "animalName": "Carnero"
     }
   ]
 }
