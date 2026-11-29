@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T17:06:46.842Z",
+  "updatedAt": "2026-11-29T17:08:35.553Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -490,6 +490,24 @@
     },
     {
       "lotteryId": "lotto_activo",
+      "drawTime": "13:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "13:00",
+      "animalNum": "07",
+      "animalName": "Perico"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "13:00",
+      "animalNum": "38",
+      "animalName": "Búfalo"
+    },
+    {
+      "lotteryId": "tropi_gana",
       "drawTime": "13:00",
       "animalNum": "33",
       "animalName": "Pescado"
