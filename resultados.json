@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T16:06:36.042Z",
+  "updatedAt": "2026-11-29T16:08:33.659Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -409,6 +409,18 @@
       "drawTime": "12:00",
       "animalNum": "34",
       "animalName": "Venado"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "12:00",
+      "animalNum": "34",
+      "animalName": "Venado"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "12:00",
+      "animalNum": "18",
+      "animalName": "Burro"
     }
   ]
 }
