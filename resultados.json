@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T18:02:39.024Z",
+  "updatedAt": "2026-11-29T18:04:32.880Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -547,6 +547,18 @@
       "drawTime": "14:00",
       "animalNum": "38",
       "animalName": "Bufalo"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "14:00",
+      "animalNum": "35",
+      "animalName": "Jirafa"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "14:00",
+      "animalNum": "20",
+      "animalName": "Cochino"
     }
   ]
 }
