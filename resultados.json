@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T18:00:44.391Z",
+  "updatedAt": "2026-11-29T18:02:39.024Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -535,6 +535,18 @@
       "drawTime": "13:30",
       "animalNum": "21",
       "animalName": "Gallo"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "14:00",
+      "animalNum": "11",
+      "animalName": "Gato"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "14:00",
+      "animalNum": "38",
+      "animalName": "Bufalo"
     }
   ]
 }
