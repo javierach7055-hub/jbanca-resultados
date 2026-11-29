@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T19:35:01.746Z",
+  "updatedAt": "2026-11-29T19:36:35.746Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -667,6 +667,12 @@
       "drawTime": "15:30",
       "animalNum": "56",
       "animalName": "Tiburon"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "15:30",
+      "animalNum": "09",
+      "animalName": "Aguila"
     }
   ]
 }
