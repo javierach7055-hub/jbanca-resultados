@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-29T00:00:55.856Z",
+  "updatedAt": "2026-11-29T00:02:33.449Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -1009,6 +1009,12 @@
       "drawTime": "19:30",
       "animalNum": "96",
       "animalName": "Caballito De Mar"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "20:00",
+      "animalNum": "05",
+      "animalName": "Leon"
     }
   ]
 }
