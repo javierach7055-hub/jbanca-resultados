@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T20:32:37.645Z",
+  "updatedAt": "2026-11-29T20:34:45.953Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -745,6 +745,18 @@
       "drawTime": "16:30",
       "animalNum": "71",
       "animalName": "Guacamaya"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "16:30",
+      "animalNum": "28",
+      "animalName": "Zamuro"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "16:30",
+      "animalNum": "17",
+      "animalName": "Pavo"
     }
   ]
 }
