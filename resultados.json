@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T20:30:45.961Z",
+  "updatedAt": "2026-11-29T20:32:37.645Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -739,6 +739,12 @@
       "drawTime": "16:15",
       "animalNum": "67",
       "animalName": "Avestruz"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "16:30",
+      "animalNum": "71",
+      "animalName": "Guacamaya"
     }
   ]
 }
