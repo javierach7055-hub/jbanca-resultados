@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T20:58:45.879Z",
+  "updatedAt": "2026-11-29T21:00:50.574Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -757,6 +757,12 @@
       "drawTime": "16:30",
       "animalNum": "17",
       "animalName": "Pavo"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "17:00",
+      "animalNum": "00",
+      "animalName": "Ballena"
     }
   ]
 }
