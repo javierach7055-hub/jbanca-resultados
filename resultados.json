@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T18:18:16.741Z",
+  "updatedAt": "2026-11-29T18:20:55.877Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -583,6 +583,12 @@
       "drawTime": "14:00",
       "animalNum": "25",
       "animalName": "Gallina"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "14:15",
+      "animalNum": "74",
+      "animalName": "Turpial"
     }
   ]
 }
