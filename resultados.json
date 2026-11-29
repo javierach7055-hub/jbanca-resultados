@@ -1,12 +1,12 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T13:04:19.087Z",
+  "updatedAt": "2026-11-29T13:06:29.982Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
       "drawTime": "09:00",
-      "animalNum": "24",
-      "animalName": "PLÁTANO"
+      "animalNum": "04",
+      "animalName": "PISTACHO"
     },
     {
       "lotteryId": "fruita_gana",
@@ -145,6 +145,30 @@
       "drawTime": "09:00",
       "animalNum": "09",
       "animalName": "águila"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "09:00",
+      "animalNum": "17",
+      "animalName": "Pavo"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "09:00",
+      "animalNum": "35",
+      "animalName": "Jirafa"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "09:00",
+      "animalNum": "12",
+      "animalName": "Caballo"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "09:00",
+      "animalNum": "04",
+      "animalName": "Alacran"
     }
   ]
 }
