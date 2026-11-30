@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T22:32:32.029Z",
+  "updatedAt": "2026-11-30T22:34:37.565Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -883,6 +883,24 @@
       "drawTime": "18:15",
       "animalNum": "44",
       "animalName": "Chiguire"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "18:30",
+      "animalNum": "10",
+      "animalName": "Tigre"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "18:30",
+      "animalNum": "08",
+      "animalName": "Raton"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "18:30",
+      "animalNum": "70",
+      "animalName": "Cangrejo"
     }
   ]
 }
