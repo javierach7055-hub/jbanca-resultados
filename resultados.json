@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T16:16:37.541Z",
+  "updatedAt": "2026-11-30T16:18:53.975Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -427,6 +427,12 @@
       "drawTime": "12:00",
       "animalNum": "26",
       "animalName": "Vaca"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "12:15",
+      "animalNum": "48",
+      "animalName": "Puercoespin"
     }
   ]
 }
