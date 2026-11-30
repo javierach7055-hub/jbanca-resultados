@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T13:32:39.471Z",
+  "updatedAt": "2026-11-30T13:34:18.364Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -181,6 +181,12 @@
       "drawTime": "09:15",
       "animalNum": "55",
       "animalName": "Oso Hormiguero"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "09:30",
+      "animalNum": "72",
+      "animalName": "Pelicano"
     }
   ]
 }
