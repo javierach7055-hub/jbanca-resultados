@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T18:32:37.809Z",
+  "updatedAt": "2026-11-30T18:34:49.388Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -595,6 +595,12 @@
       "drawTime": "14:30",
       "animalNum": "71",
       "animalName": "Guacamaya"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "00",
+      "animalName": "Ballena"
     }
   ]
 }
