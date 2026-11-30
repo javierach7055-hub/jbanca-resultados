@@ -23,9 +23,10 @@ jobs:
       - name: Ejecutar robot de resultados
         run: node scraper.mjs
 
-      - name: Guardar resultados.json si hubo cambios
+      - name: Guardar resultados.json e historial si hubo cambios
         run: |
           git config user.name "JBanca Bot"
           git config user.email "bot@jbancapro.local"
-          git add resultados.json
+          git add resultados.json historial/
           git diff --staged --quiet || (git commit -m "Resultados actualizados" && git push)
+
