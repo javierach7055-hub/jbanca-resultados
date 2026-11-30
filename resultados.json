@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-11-30T15:04:59.482Z",
+  "updatedAt": "2026-11-30T15:06:41.294Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -17,8 +17,8 @@
     {
       "lotteryId": "fruita_gana",
       "drawTime": "11:00",
-      "animalNum": "31",
-      "animalName": "LECHOSA"
+      "animalNum": "10",
+      "animalName": "MANZANA"
     },
     {
       "lotteryId": "fruita_gana",
@@ -331,6 +331,12 @@
       "drawTime": "11:00",
       "animalNum": "16",
       "animalName": "Oso"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "11:00",
+      "animalNum": "07",
+      "animalName": "Perico"
     }
   ]
 }
