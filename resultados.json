@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updatedAt": "2026-12-01T00:00:30.311Z",
+  "updatedAt": "2026-12-01T00:02:42.639Z",
   "results": [
     {
       "lotteryId": "fruita_gana",
@@ -985,6 +985,12 @@
       "drawTime": "19:30",
       "animalNum": "23",
       "animalName": "Cebra"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "20:00",
+      "animalNum": "18",
+      "animalName": "Burro"
     }
   ]
 }
