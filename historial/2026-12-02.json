@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T17:02:57.118Z",
+  "updatedAt": "2026-12-02T17:04:35.851Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -403,6 +403,12 @@
       "drawTime": "13:00",
       "animalNum": "32",
       "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "13:00",
+      "animalNum": "04",
+      "animalName": "Alacran"
     }
   ]
 }
