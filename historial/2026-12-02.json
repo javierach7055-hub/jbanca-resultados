@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T21:01:01.186Z",
+  "updatedAt": "2026-12-02T21:02:55.042Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -703,6 +703,18 @@
       "drawTime": "16:30",
       "animalNum": "60",
       "animalName": "Tiburón"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "17:00",
+      "animalNum": "12",
+      "animalName": "Caballo"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "17:00",
+      "animalNum": "30",
+      "animalName": "Caiman"
     }
   ]
 }
