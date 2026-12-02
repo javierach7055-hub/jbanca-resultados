@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T17:04:35.851Z",
+  "updatedAt": "2026-12-02T17:06:43.578Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -409,6 +409,18 @@
       "drawTime": "13:00",
       "animalNum": "04",
       "animalName": "Alacran"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "13:00",
+      "animalNum": "27",
+      "animalName": "Perro"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "13:00",
+      "animalNum": "11",
+      "animalName": "Gato"
     }
   ]
 }
