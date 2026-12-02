@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T21:14:41.841Z",
+  "updatedAt": "2026-12-02T21:16:40.752Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -757,6 +757,18 @@
       "drawTime": "17:00",
       "animalNum": "36",
       "animalName": "Culebra"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "17:15",
+      "animalNum": "58",
+      "animalName": "Hormiga"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "17:00",
+      "animalNum": "20",
+      "animalName": "TORONJA"
     }
   ]
 }
