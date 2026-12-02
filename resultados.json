@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T23:32:36.257Z",
+  "updatedAt": "2026-12-02T23:34:35.322Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -937,6 +937,18 @@
       "drawTime": "19:15",
       "animalNum": "74",
       "animalName": "Turpial"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "19:30",
+      "animalNum": "55",
+      "animalName": "Oso Hormiguero"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "19:30",
+      "animalNum": "56",
+      "animalName": "Armiño"
     }
   ]
 }
