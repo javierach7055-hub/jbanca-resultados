@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updatedAt": "2026-12-02T19:33:06.987Z",
+  "updatedAt": "2026-12-02T19:34:38.055Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -613,6 +613,12 @@
       "drawTime": "15:30",
       "animalNum": "74",
       "animalName": "Turpial"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "15:30",
+      "animalNum": "07",
+      "animalName": "Perico"
     }
   ]
 }
