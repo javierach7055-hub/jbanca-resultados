@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T17:08:47.919Z",
+  "updatedAt": "2026-12-03T17:10:45.551Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -430,6 +430,12 @@
     },
     {
       "lotteryId": "la_granjita",
+      "drawTime": "13:00",
+      "animalNum": "28",
+      "animalName": "Zamuro"
+    },
+    {
+      "lotteryId": "ruleta_activa",
       "drawTime": "13:00",
       "animalNum": "28",
       "animalName": "Zamuro"
