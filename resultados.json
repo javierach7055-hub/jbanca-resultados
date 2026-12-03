@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T18:07:06.025Z",
+  "updatedAt": "2026-12-03T18:08:46.663Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -511,6 +511,12 @@
       "drawTime": "14:00",
       "animalNum": "55",
       "animalName": "Oso Hormiguero"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "14:00",
+      "animalNum": "34",
+      "animalName": "Venado"
     }
   ]
 }
