@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T18:32:44.121Z",
+  "updatedAt": "2026-12-03T18:34:40.867Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -529,6 +529,12 @@
       "drawTime": "14:00",
       "animalNum": "04",
       "animalName": "PISTACHO"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "32",
+      "animalName": "Ardilla"
     }
   ]
 }
