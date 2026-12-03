@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T14:32:53.387Z",
+  "updatedAt": "2026-12-03T14:34:36.687Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -199,6 +199,18 @@
       "drawTime": "10:30",
       "animalNum": "22",
       "animalName": "Camello"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "10:30",
+      "animalNum": "20",
+      "animalName": "Cochino"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "10:30",
+      "animalNum": "65",
+      "animalName": "Gorila"
     }
   ]
 }
