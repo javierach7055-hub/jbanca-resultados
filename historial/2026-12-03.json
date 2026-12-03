@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T23:02:37.165Z",
+  "updatedAt": "2026-12-03T23:04:41.579Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -889,6 +889,12 @@
       "drawTime": "19:00",
       "animalNum": "48",
       "animalName": "Puercoespin"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "19:00",
+      "animalNum": "31",
+      "animalName": "Lapa"
     }
   ]
 }
