@@ -1,5 +1,12 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T12:01:08.817Z",
-  "results": []
+  "updatedAt": "2026-12-03T12:02:46.014Z",
+  "results": [
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "08:00",
+      "animalNum": "34",
+      "animalName": "Venado"
+    }
+  ]
 }
