@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T18:34:40.867Z",
+  "updatedAt": "2026-12-03T18:36:35.978Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -535,6 +535,12 @@
       "drawTime": "14:30",
       "animalNum": "32",
       "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "14:30",
+      "animalNum": "16",
+      "animalName": "Oso"
     }
   ]
 }
