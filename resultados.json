@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T13:34:20.772Z",
+  "updatedAt": "2026-12-03T13:36:46.754Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -121,6 +121,18 @@
       "drawTime": "09:30",
       "animalNum": "20",
       "animalName": "Cochino"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "09:30",
+      "animalNum": "56",
+      "animalName": "Tiburon"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "09:30",
+      "animalNum": "00",
+      "animalName": "Ballena"
     }
   ]
 }
