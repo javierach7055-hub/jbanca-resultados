@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-03T13:04:35.513Z",
+  "updatedAt": "2026-12-03T13:06:35.230Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -61,6 +61,18 @@
       "drawTime": "09:00",
       "animalNum": "13",
       "animalName": "Mono"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "09:00",
+      "animalNum": "0",
+      "animalName": "Delfin"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "09:00",
+      "animalNum": "34",
+      "animalName": "Venado"
     }
   ]
 }
