@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T23:00:23.969Z",
+  "updatedAt": "2026-12-04T23:02:33.473Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -871,6 +871,24 @@
       "drawTime": "18:30",
       "animalNum": "44",
       "animalName": "Puma"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "19:00",
+      "animalNum": "00",
+      "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "19:00",
+      "animalNum": "26",
+      "animalName": "Vaca"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "19:00",
+      "animalNum": "36",
+      "animalName": "Culebra"
     }
   ]
 }
