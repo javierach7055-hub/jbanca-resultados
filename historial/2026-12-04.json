@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T22:00:46.055Z",
+  "updatedAt": "2026-12-04T22:02:38.597Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -787,6 +787,12 @@
       "drawTime": "17:30",
       "animalNum": "15",
       "animalName": "Zorro"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "18:00",
+      "animalNum": "22",
+      "animalName": "Camello"
     }
   ]
 }
