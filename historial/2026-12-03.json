@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updatedAt": "2026-12-04T00:02:21.763Z",
+  "updatedAt": "2026-12-04T00:04:51.021Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -955,6 +955,12 @@
       "drawTime": "19:30",
       "animalNum": "25",
       "animalName": "Gallina"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "20:00",
+      "animalNum": "36",
+      "animalName": "Culebra"
     }
   ]
 }
