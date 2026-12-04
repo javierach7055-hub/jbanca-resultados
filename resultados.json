@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updatedAt": "2026-12-04T22:16:32.886Z",
+  "updatedAt": "2026-12-04T22:18:38.662Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -847,6 +847,12 @@
       "drawTime": "18:00",
       "animalNum": "04",
       "animalName": "PISTACHO"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "18:15",
+      "animalNum": "86",
+      "animalName": "Buey"
     }
   ]
 }
