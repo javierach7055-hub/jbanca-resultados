@@ -13,17 +13,22 @@ const LOTTERY_SOURCES = [
   { id: 'chance_animalitos', source: 'loteriadehoy', slug: 'chanceconanimalitos' },
   { id: 'ruleta_activa', source: 'loteriadehoy', slug: 'ruletaactiva' },
 
-  // 2 loterías nuevas en LoteriaDeHoy
+  // 2 loterías nuevas en LoteriaDeHoy (con respaldo oficial en granjamillonaria.com)
   { id: 'loto_chaima', source: 'loteriadehoy', slug: 'lotochaima' },
-  { id: 'granja_millonaria', source: 'loteriadehoy', slug: 'granjamillonaria' },
+  {
+    id: 'granja_millonaria',
+    source: 'loteriadehoy',
+    slug: 'granjamillionaria',
+    fallbackUrl: 'https://granjamillonaria.com'
+  },
 
-  // 3 loterías nuevas en LottoResultados (todas desde lottoresultados.com con horarios completos)
-  { id: 'condor_gana', source: 'lottoresultados', url: 'https://www.lottoresultados.com/resultados/animalitos/condor-gana' },
-  { id: 'tropi_gana', source: 'lottoresultados', url: 'https://www.lottoresultados.com/resultados/animalitos/tropi-gana' },
-  { id: 'el_granjazo', source: 'lottoresultados', url: 'https://www.lottoresultados.com/resultados/animalitos/el-granjazo-granja-millonaria' },
+  // 3 loterías nuevas en LottoResultados
+  { id: 'condor_gana', source: 'lottoresultados', url: 'https://lottoresultados.com' },
+  { id: 'tropi_gana', source: 'lottoresultados', url: 'https://lottoresultados.com' },
+  { id: 'el_granjazo', source: 'lottoresultados', url: 'https://lottoresultados.com' },
 
   // 1 lotería nueva de frutas en TuAzar
-  { id: 'fruita_gana', source: 'tuazar_frutas', url: 'https://resultados.tuazar.com/loteria/frutas/resultados' }
+  { id: 'fruita_gana', source: 'tuazar_frutas', url: 'https://tuazar.com' }
 ];
 
 function getCaracasDateTime() {
@@ -63,7 +68,6 @@ function extractTime24(rawLine) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Descarga HTML directo con User-Agent real (evita bloqueo 429 de r.jina.ai en LottoResultados)
 async function fetchHtmlDirect(targetUrl) {
   const res = await fetch(targetUrl, {
     headers: {
@@ -81,7 +85,7 @@ async function fetchHtmlDirect(targetUrl) {
 }
 
 async function fetchJinaRaw(targetUrl) {
-  const jinaUrl = `https://r.jina.ai/${targetUrl}`;
+  const jinaUrl = `https://jina.ai{targetUrl}`;
   const res = await fetch(jinaUrl, {
     headers: {
       'Accept': 'text/plain',
@@ -95,48 +99,90 @@ async function fetchJinaRaw(targetUrl) {
   return await res.text();
 }
 
-// Parser 1: LoteriaDeHoy
-async function fetchFromLoteriaDeHoy(lotteryId, slug, dateStr) {
-  const targetUrl = `https://loteriadehoy.com/animalito/${slug}/resultados/${dateStr}/`;
-  const text = await fetchJinaRaw(targetUrl);
-  if (!text) return [];
+// Parser 1: LoteriaDeHoy (con respaldo oficial en granjamillonaria.com)
+async function fetchFromLoteriaDeHoy(lotteryId, slug, dateStr, fallbackUrl = '') {
+  const targetUrl = `https://loteriadehoy.com{slug}/resultados/${dateStr}/`;
+  let text = await fetchJinaRaw(targetUrl);
 
-  const lines = text
-    .split('\n')
-    .map((l) => l.replace(/^#+\s*/, '').trim())
-    .filter((l) => l.length > 0 && l !== '-');
+  // Si falla la URL con fecha específica, intenta la página principal de resultados de esa lotería en LoteriaDeHoy
+  if (!text) {
+    await sleep(1000);
+    text = await fetchJinaRaw(`https://loteriadehoy.com{slug}/resultados/`);
+  }
 
   const found = [];
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i];
-    if (line.startsWith('Quieres hacer publicidad')) break;
+  if (text) {
+    const lines = text
+      .split('\n')
+      .map((l) => l.replace(/^#+\s*/, '').trim())
+      .filter((l) => l.length > 0 && l !== '-');
 
-    const animalMatch = line.match(/^(00|0A|0B|[0-9]{1,2})\s+([A-Za-zÁÉÍÓÚáéíóúÑñ0-9\s]+)$/);
-    if (!animalMatch) continue;
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i];
+      if (line.startsWith('Quieres hacer publicidad')) break;
 
-    let drawTime = null;
-    for (let offset = 1; offset <= 3; offset++) {
-      const parsedTime = extractTime24(lines[i + offset] || '');
-      if (parsedTime) {
-        drawTime = parsedTime;
-        break;
+      const animalMatch = line.match(/^(00|0A|0B|[0-9]{1,2})\s+([A-Za-zÁÉÍÓÚáéíóúÑñ0-9\s]+)$/);
+      if (!animalMatch) continue;
+
+      let drawTime = null;
+      for (let offset = 1; offset <= 3; offset++) {
+        const parsedTime = extractTime24(lines[i + offset] || '');
+        if (parsedTime) {
+          drawTime = parsedTime;
+          break;
+        }
+      }
+
+      const normalized = normalizeAnimalNum(animalMatch[1], lotteryId);
+      if (drawTime && normalized !== null) {
+        found.push({
+          lotteryId,
+          drawTime,
+          animalNum: normalized,
+          animalName: animalMatch[2].trim()
+        });
       }
     }
+  }
 
-    const normalized = normalizeAnimalNum(animalMatch[1], lotteryId);
-    if (drawTime && normalized !== null) {
-      found.push({
-        lotteryId,
-        drawTime,
-        animalNum: normalized,
-        animalName: animalMatch[2].trim()
-      });
+  // Respaldo: página oficial granjamillonaria.com si LoteriaDeHoy devolvió 0 resultados
+  if (found.length === 0 && fallbackUrl) {
+    const fbText = await fetchJinaRaw(fallbackUrl);
+    if (fbText) {
+      const lines = fbText
+        .split('\n')
+        .map((l) => l.replace(/^#+\s*/, '').trim())
+        .filter((l) => l.length > 0 && l !== '-');
+
+      for (let i = 0; i < lines.length; i++) {
+        const drawTime = extractTime24(lines[i]);
+        if (!drawTime) continue;
+
+        for (let offset = -2; offset <= 2; offset++) {
+          if (offset === 0) continue;
+          const candidate = lines[i + offset] || '';
+          const m = candidate.match(/^(00|[0-9]{1,2})\s+([A-Za-zÁÉÍÓÚáéíóúÑñ\s]+)$/);
+          if (m) {
+            const normalized = normalizeAnimalNum(m[1], lotteryId);
+            if (normalized !== null) {
+              found.push({
+                lotteryId,
+                drawTime,
+                animalNum: normalized,
+                animalName: m[2].trim()
+              });
+              break;
+            }
+          }
+        }
+      }
     }
   }
+
   return found;
 }
 
-// Parser 2: LottoResultados (HTML directo sin pasar por Jina + fallback Jina)
+// Parser 2: LottoResultados
 async function fetchFromLottoResultados(lotteryId, targetUrl, dateStr) {
   let content = await fetchHtmlDirect(targetUrl);
   if (!content) {
@@ -147,7 +193,6 @@ async function fetchFromLottoResultados(lotteryId, targetUrl, dateStr) {
 
   const foundMap = new Map();
 
-  // Método A: atributo alt="Resultado 61 Turpial de ... el 2026-11-26 a las 09:30"
   const altRegex = new RegExp(
     `Resultado\\s+(00|0A|0B|[0-9]{1,2})\\s+([A-Za-zÁÉÍÓÚáéíóúÑñ\\s]+?)\\s+de\\s+.+?\\s+el\\s+${dateStr}\\s+a\\s+las\\s+(\\d{1,2}:\\d{2})`,
     'gi'
@@ -168,7 +213,6 @@ async function fetchFromLottoResultados(lotteryId, targetUrl, dateStr) {
     }
   }
 
-  // Método B: limpiar etiquetas HTML y leer bloque "Resultados de Hoy" hasta "Resultados de Ayer"
   const plainText = content
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
     .replace(/<style[\s\S]*?<\/style>/gi, ' ')
@@ -247,79 +291,68 @@ async function fetchFromTuAzarFrutas(lotteryId, targetUrl) {
         fruitNum = cleanPrev;
       }
     }
-
-    const normalized = fruitNum !== null ? normalizeAnimalNum(fruitNum, lotteryId) : null;
-    if (normalized !== null && fruitName) {
-      foundMap.set(drawTime, {
-        lotteryId,
-        drawTime,
-        animalNum: normalized,
-        animalName: fruitName
-      });
-    }
-  }
-
-  return Array.from(foundMap.values());
+const normalized = fruitNum !== null ? normalizeAnimalNum(fruitNum, lotteryId) : null;
+if (normalized !== null && fruitName) {
+foundMap.set(drawTime, {
+lotteryId,
+drawTime,
+animalNum: normalized,
+animalName: fruitName
+});
 }
-
+}
+return Array.from(foundMap.values());
+}
 async function run() {
-  const { date: today, time: currentTime } = getCaracasDateTime();
-  fs.mkdirSync('historial', { recursive: true });
-
-  let previous = { date: today, updatedAt: new Date().toISOString(), results: [] };
-
-  if (fs.existsSync('resultados.json')) {
-    try {
-      const parsed = JSON.parse(fs.readFileSync('resultados.json', 'utf8'));
-      if (parsed.date === today && Array.isArray(parsed.results)) {
-        previous = parsed;
-      } else if (parsed.date && parsed.date < today && Array.isArray(parsed.results) && parsed.results.length > 0) {
-        const prevHistPath = path.join('historial', `${parsed.date}.json`);
-        if (!fs.existsSync(prevHistPath)) {
-          fs.writeFileSync(prevHistPath, JSON.stringify(parsed, null, 2), 'utf8');
-        }
-      }
-    } catch {}
-  }
-
-  const map = new Map();
-  for (const item of previous.results) {
-    if (item.drawTime <= currentTime) {
-      map.set(`${item.lotteryId}|${item.drawTime}`, item);
-    }
-  }
-
-  for (const src of LOTTERY_SOURCES) {
-    try {
-      let items = [];
-      if (src.source === 'loteriadehoy') {
-        items = await fetchFromLoteriaDeHoy(src.id, src.slug, today);
-      } else if (src.source === 'lottoresultados') {
-        items = await fetchFromLottoResultados(src.id, src.url, today);
-      } else if (src.source === 'tuazar_frutas') {
-        items = await fetchFromTuAzarFrutas(src.id, src.url);
-      }
-
-      const validItems = items.filter((item) => item.drawTime <= currentTime);
-      console.log(`${src.id}: ${validItems.length} resultados válidos`);
-      for (const item of validItems) {
-        map.set(`${item.lotteryId}|${item.drawTime}`, item);
-      }
-    } catch (err) {
-      console.warn(`Error en ${src.id}:`, err.message);
-    }
-  }
-
-  const output = {
-    date: today,
-    updatedAt: new Date().toISOString(),
-    results: Array.from(map.values())
-  };
-
-  const serialized = JSON.stringify(output, null, 2);
-  fs.writeFileSync('resultados.json', serialized, 'utf8');
-  fs.writeFileSync(path.join('historial', `${today}.json`), serialized, 'utf8');
-  console.log(`Guardado resultados.json y historial/${today}.json con ${output.results.length} resultados totales.`);
+const { date: today, time: currentTime } = getCaracasDateTime();
+fs.mkdirSync('historial', { recursive: true });
+let previous = { date: today, updatedAt: new Date().toISOString(), results: [] };
+if (fs.existsSync('resultados.json')) {
+try {
+const parsed = JSON.parse(fs.readFileSync('resultados.json', 'utf8'));
+if (parsed.date === today && Array.isArray(parsed.results)) {
+previous = parsed;
+} else if (parsed.date && parsed.date < today && Array.isArray(parsed.results) && parsed.results.length > 0) {
+const prevHistPath = path.join('historial', ${parsed.date}.json);
+if (!fs.existsSync(prevHistPath)) {
+fs.writeFileSync(prevHistPath, JSON.stringify(parsed, null, 2), 'utf8');
 }
-
+}
+} catch {}
+}
+const map = new Map();
+for (const item of previous.results) {
+if (item.drawTime <= currentTime) {
+map.set(${item.lotteryId}|${item.drawTime}, item);
+}
+}
+for (const src of LOTTERY_SOURCES) {
+try {
+let items = [];
+if (src.source === 'loteriadehoy') {
+items = await fetchFromLoteriaDeHoy(src.id, src.slug, today, src.fallbackUrl || '');
+} else if (src.source === 'lottoresultados') {
+items = await fetchFromLottoResultados(src.id, src.url, today);
+} else if (src.source === 'tuazar_frutas') {
+items = await fetchFromTuAzarFrutas(src.id, src.url);
+}
+const validItems = items.filter((item) => item.drawTime <= currentTime);
+console.log(${src.id}: ${validItems.length} resultados válidos);
+for (const item of validItems) {
+map.set(${item.lotteryId}|${item.drawTime}, item);
+}
+} catch (err) {
+console.warn(Error en ${src.id}:, err.message);
+}
+}
+const output = {
+date: today,
+updatedAt: new Date().toISOString(),
+results: Array.from(map.values())
+};
+const serialized = JSON.stringify(output, null, 2);
+fs.writeFileSync('resultados.json', serialized, 'utf8');
+fs.writeFileSync(path.join('historial', ${today}.json), serialized, 'utf8');
+console.log(Guardado resultados.json y historial/${today}.json con ${output.results.length} resultados totales.);
+}
 run();
