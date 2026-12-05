@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updatedAt": "2026-12-05T19:06:35.373Z",
+  "updatedAt": "2026-12-05T19:08:39.777Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -577,6 +577,18 @@
       "drawTime": "15:00",
       "animalNum": "31",
       "animalName": "Lapa"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "15:00",
+      "animalNum": "69",
+      "animalName": "Conejo"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "15:00",
+      "animalNum": "28",
+      "animalName": "Zamuro"
     }
   ]
 }
