@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T19:14:56.163Z",
+  "updatedAt": "2026-12-06T19:16:39.685Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -631,6 +631,12 @@
       "drawTime": "15:00",
       "animalNum": "36",
       "animalName": "Culebra"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "15:15",
+      "animalNum": "0",
+      "animalName": "Delfin"
     }
   ]
 }
