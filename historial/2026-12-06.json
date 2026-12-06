@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T20:18:31.320Z",
+  "updatedAt": "2026-12-06T20:20:37.184Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -715,6 +715,12 @@
       "drawTime": "16:00",
       "animalNum": "22",
       "animalName": "AVELLANA"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "16:15",
+      "animalNum": "88",
+      "animalName": "Erizo De Mar"
     }
   ]
 }
