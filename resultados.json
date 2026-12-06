@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T18:34:39.817Z",
+  "updatedAt": "2026-12-06T18:36:49.973Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -565,6 +565,12 @@
       "drawTime": "14:30",
       "animalNum": "50",
       "animalName": "Canario"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "00",
+      "animalName": "Ballena"
     }
   ]
 }
