@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T23:08:58.913Z",
+  "updatedAt": "2026-12-06T23:10:36.016Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -973,6 +973,12 @@
       "drawTime": "19:00",
       "animalNum": "28",
       "animalName": "COCO"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "19:00",
+      "animalNum": "00",
+      "animalName": "Ballena"
     }
   ]
 }
