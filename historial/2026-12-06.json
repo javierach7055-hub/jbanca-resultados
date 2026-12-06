@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T22:36:29.501Z",
+  "updatedAt": "2026-12-06T22:38:36.815Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -907,6 +907,18 @@
       "drawTime": "18:30",
       "animalNum": "27",
       "animalName": "Perro"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "18:30",
+      "animalNum": "41",
+      "animalName": "Canguro"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "18:30",
+      "animalNum": "0",
+      "animalName": "Delfin"
     }
   ]
 }
