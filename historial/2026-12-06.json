@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T16:32:47.770Z",
+  "updatedAt": "2026-12-06T16:34:32.775Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -397,6 +397,18 @@
       "drawTime": "12:30",
       "animalNum": "88",
       "animalName": "Erizo De Mar"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "12:30",
+      "animalNum": "21",
+      "animalName": "Gallo"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "12:30",
+      "animalNum": "09",
+      "animalName": "águila"
     }
   ]
 }
