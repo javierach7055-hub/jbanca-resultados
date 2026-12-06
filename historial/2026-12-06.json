@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T19:02:36.686Z",
+  "updatedAt": "2026-12-06T19:04:38.913Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -589,6 +589,24 @@
       "drawTime": "15:00",
       "animalNum": "50",
       "animalName": "Canario"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "15:00",
+      "animalNum": "30",
+      "animalName": "Caiman"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "15:00",
+      "animalNum": "03",
+      "animalName": "Ciempiés"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "15:00",
+      "animalNum": "0",
+      "animalName": "Delfín"
     }
   ]
 }
