@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T13:08:32.842Z",
+  "updatedAt": "2026-12-06T13:10:42.913Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -103,6 +103,12 @@
       "drawTime": "09:00",
       "animalNum": "17",
       "animalName": "MELOCOTÓN"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "09:00",
+      "animalNum": "05",
+      "animalName": "Leon"
     }
   ]
 }
