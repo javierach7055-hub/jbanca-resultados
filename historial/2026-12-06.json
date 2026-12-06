@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T13:04:46.841Z",
+  "updatedAt": "2026-12-06T13:06:32.779Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -91,6 +91,18 @@
       "drawTime": "09:00",
       "animalNum": "24",
       "animalName": "Iguana"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "09:00",
+      "animalNum": "26",
+      "animalName": "Vaca"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "09:00",
+      "animalNum": "17",
+      "animalName": "MELOCOTÓN"
     }
   ]
 }
