@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T15:16:42.055Z",
+  "updatedAt": "2026-12-06T15:18:36.537Z",
   "results": [
     {
       "lotteryId": "loto_chaima",
@@ -289,6 +289,18 @@
       "drawTime": "11:00",
       "animalNum": "14",
       "animalName": "Paloma"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "11:15",
+      "animalNum": "37",
+      "animalName": "Tortuga"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "11:00",
+      "animalNum": "29",
+      "animalName": "Elefante"
     }
   ]
 }
