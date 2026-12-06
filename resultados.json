@@ -1,5 +1,12 @@
 {
   "date": "2026-12-06",
-  "updatedAt": "2026-12-06T12:09:27.811Z",
-  "results": []
+  "updatedAt": "2026-12-06T12:18:57.218Z",
+  "results": [
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "08:00",
+      "animalNum": "37",
+      "animalName": "Tortuga"
+    }
+  ]
 }
