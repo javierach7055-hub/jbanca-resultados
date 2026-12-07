@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T19:06:47.042Z",
+  "updatedAt": "2026-12-07T19:08:54.810Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -625,6 +625,12 @@
       "drawTime": "15:00",
       "animalNum": "36",
       "animalName": "KIWI"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "15:00",
+      "animalNum": "0",
+      "animalName": "Delfin"
     }
   ]
 }
