@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T18:30:48.468Z",
+  "updatedAt": "2026-12-07T18:32:38.946Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -559,6 +559,12 @@
       "drawTime": "14:15",
       "animalNum": "93",
       "animalName": "Gaviota"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "14:30",
+      "animalNum": "73",
+      "animalName": "Hipopotamo"
     }
   ]
 }
