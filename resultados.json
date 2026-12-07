@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T22:34:34.620Z",
+  "updatedAt": "2026-12-07T22:38:47.247Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -907,6 +907,18 @@
       "drawTime": "18:30",
       "animalNum": "69",
       "animalName": "Pavo Real"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "18:15",
+      "animalNum": "87",
+      "animalName": "Cabra"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "18:30",
+      "animalNum": "22",
+      "animalName": "Camello"
     }
   ]
 }
