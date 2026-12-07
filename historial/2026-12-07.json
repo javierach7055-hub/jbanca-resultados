@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T16:00:51.646Z",
+  "updatedAt": "2026-12-07T16:02:38.621Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -319,6 +319,18 @@
       "drawTime": "11:30",
       "animalNum": "63",
       "animalName": "Cachicamo"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "12:00",
+      "animalNum": "22",
+      "animalName": "Camello"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "12:00",
+      "animalNum": "41",
+      "animalName": "Canguro"
     }
   ]
 }
