@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T17:04:33.498Z",
+  "updatedAt": "2026-12-07T17:06:48.919Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -427,6 +427,24 @@
       "drawTime": "13:00",
       "animalNum": "21",
       "animalName": "Gallo"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "13:00",
+      "animalNum": "24",
+      "animalName": "Iguana"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "13:00",
+      "animalNum": "05",
+      "animalName": "Leon"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "13:00",
+      "animalNum": "02",
+      "animalName": "Toro"
     }
   ]
 }
