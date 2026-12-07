@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T19:10:43.349Z",
+  "updatedAt": "2026-12-07T19:33:45.464Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -631,6 +631,12 @@
       "drawTime": "15:00",
       "animalNum": "0",
       "animalName": "Delfin"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "15:15",
+      "animalNum": "20",
+      "animalName": "Cochino"
     }
   ]
 }
