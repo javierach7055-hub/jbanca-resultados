@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T23:00:44.521Z",
+  "updatedAt": "2026-12-07T23:02:50.358Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -919,6 +919,24 @@
       "drawTime": "18:30",
       "animalNum": "22",
       "animalName": "Camello"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "19:00",
+      "animalNum": "10",
+      "animalName": "Tigre"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "19:00",
+      "animalNum": "37",
+      "animalName": "Tortuga"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "19:00",
+      "animalNum": "16",
+      "animalName": "Oso"
     }
   ]
 }
