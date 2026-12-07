@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T18:32:38.946Z",
+  "updatedAt": "2026-12-07T18:34:44.269Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -565,6 +565,12 @@
       "drawTime": "14:30",
       "animalNum": "73",
       "animalName": "Hipopotamo"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "24",
+      "animalName": "Iguana"
     }
   ]
 }
