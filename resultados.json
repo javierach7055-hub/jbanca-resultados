@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T23:02:50.358Z",
+  "updatedAt": "2026-12-07T23:04:36.630Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -934,6 +934,12 @@
     },
     {
       "lotteryId": "tropi_gana",
+      "drawTime": "19:00",
+      "animalNum": "16",
+      "animalName": "Oso"
+    },
+    {
+      "lotteryId": "chance_animalitos",
       "drawTime": "19:00",
       "animalNum": "16",
       "animalName": "Oso"
