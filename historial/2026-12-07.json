@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T21:30:42.126Z",
+  "updatedAt": "2026-12-07T21:32:33.222Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -811,6 +811,12 @@
       "drawTime": "17:15",
       "animalNum": "41",
       "animalName": "Canguro"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "17:30",
+      "animalNum": "61",
+      "animalName": "Panda"
     }
   ]
 }
