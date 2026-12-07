@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-07T12:32:38.670Z",
+  "updatedAt": "2026-12-07T12:34:31.026Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -43,6 +43,12 @@
       "drawTime": "08:30",
       "animalNum": "23",
       "animalName": "Cebra"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "08:30",
+      "animalNum": "03",
+      "animalName": "Ciempies"
     }
   ]
 }
