@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updatedAt": "2026-12-08T00:32:36.547Z",
+  "updatedAt": "2026-12-08T00:34:32.233Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -1027,6 +1027,12 @@
       "drawTime": "20:15",
       "animalNum": "48",
       "animalName": "Puercoespin"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "20:30",
+      "animalNum": "13",
+      "animalName": "Mono"
     }
   ]
 }
