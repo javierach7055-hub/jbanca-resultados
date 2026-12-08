@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updatedAt": "2026-12-08T19:04:42.987Z",
+  "updatedAt": "2026-12-08T19:06:42.087Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -589,6 +589,18 @@
       "drawTime": "15:00",
       "animalNum": "54",
       "animalName": "Grillo"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "15:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "15:00",
+      "animalNum": "28",
+      "animalName": "Zamuro"
     }
   ]
 }
