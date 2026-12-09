@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T14:06:43.401Z",
+  "updatedAt": "2026-12-09T14:08:44.359Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -193,6 +193,18 @@
       "drawTime": "10:00",
       "animalNum": "23",
       "animalName": "Cebra"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "10:00",
+      "animalNum": "00",
+      "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "10:00",
+      "animalNum": "14",
+      "animalName": "CEREZA"
     }
   ]
 }
