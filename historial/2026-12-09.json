@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T19:32:37.800Z",
+  "updatedAt": "2026-12-09T19:34:45.941Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -643,6 +643,12 @@
       "drawTime": "15:30",
       "animalNum": "59",
       "animalName": "Pantera"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "15:30",
+      "animalNum": "21",
+      "animalName": "Gallo"
     }
   ]
 }
