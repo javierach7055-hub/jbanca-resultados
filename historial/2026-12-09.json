@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T20:02:41.055Z",
+  "updatedAt": "2026-12-09T20:04:43.920Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -667,6 +667,18 @@
       "drawTime": "16:00",
       "animalNum": "34",
       "animalName": "Venado"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "16:00",
+      "animalNum": "15",
+      "animalName": "Zorro"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "16:00",
+      "animalNum": "08",
+      "animalName": "Raton"
     }
   ]
 }
