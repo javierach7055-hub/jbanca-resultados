@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T13:04:37.226Z",
+  "updatedAt": "2026-12-09T13:06:36.355Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -55,6 +55,18 @@
       "drawTime": "09:00",
       "animalNum": "07",
       "animalName": "Perico"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "09:00",
+      "animalNum": "44",
+      "animalName": "Chiguire"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "09:00",
+      "animalNum": "34",
+      "animalName": "Venado"
     }
   ]
 }
