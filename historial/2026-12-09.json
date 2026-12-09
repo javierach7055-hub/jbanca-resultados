@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T14:32:53.628Z",
+  "updatedAt": "2026-12-09T14:34:29.995Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -211,6 +211,12 @@
       "drawTime": "10:15",
       "animalNum": "07",
       "animalName": "Perico"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "10:30",
+      "animalNum": "15",
+      "animalName": "Zorro"
     }
   ]
 }
