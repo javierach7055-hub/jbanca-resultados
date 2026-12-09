@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T13:08:34.817Z",
+  "updatedAt": "2026-12-09T13:10:45.288Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -79,6 +79,24 @@
       "drawTime": "09:00",
       "animalNum": "04",
       "animalName": "Alacrán"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "09:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "08:30",
+      "animalNum": "35",
+      "animalName": "Jirafa"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "09:00",
+      "animalNum": "09",
+      "animalName": "Aguila"
     }
   ]
 }
