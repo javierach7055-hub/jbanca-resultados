@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T13:18:35.386Z",
+  "updatedAt": "2026-12-09T13:20:40.127Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -97,6 +97,18 @@
       "drawTime": "09:00",
       "animalNum": "09",
       "animalName": "Aguila"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "09:15",
+      "animalNum": "69",
+      "animalName": "Conejo"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "09:00",
+      "animalNum": "05",
+      "animalName": "MELÓN"
     }
   ]
 }
