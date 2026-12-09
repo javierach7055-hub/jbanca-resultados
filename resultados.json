@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T15:02:40.757Z",
+  "updatedAt": "2026-12-09T15:04:42.699Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -247,6 +247,30 @@
       "drawTime": "11:00",
       "animalNum": "50",
       "animalName": "Canario"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "11:00",
+      "animalNum": "11",
+      "animalName": "Gato"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "11:00",
+      "animalNum": "17",
+      "animalName": "Pavo"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "11:00",
+      "animalNum": "34",
+      "animalName": "Venado"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "11:00",
+      "animalNum": "13",
+      "animalName": "Mono"
     }
   ]
 }
