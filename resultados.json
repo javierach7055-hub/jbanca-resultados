@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updatedAt": "2026-12-09T16:08:36.622Z",
+  "updatedAt": "2026-12-09T16:10:49.101Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -373,6 +373,18 @@
       "drawTime": "12:00",
       "animalNum": "27",
       "animalName": "DURAZNO"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "12:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "12:00",
+      "animalNum": "01",
+      "animalName": "Carnero"
     }
   ]
 }
