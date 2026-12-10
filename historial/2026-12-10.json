@@ -1,5 +1,12 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T12:00:49.107Z",
-  "results": []
+  "updatedAt": "2026-12-10T12:02:38.188Z",
+  "results": [
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "08:00",
+      "animalNum": "35",
+      "animalName": "Jirafa"
+    }
+  ]
 }
