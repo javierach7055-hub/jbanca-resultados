@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T18:18:45.668Z",
+  "updatedAt": "2026-12-10T18:20:46.465Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -535,6 +535,30 @@
       "drawTime": "14:00",
       "animalNum": "03",
       "animalName": "TAMARINDO"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "14:15",
+      "animalNum": "47",
+      "animalName": "Pavo Real"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "13:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "14:00",
+      "animalNum": "12",
+      "animalName": "Caballo"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "14:00",
+      "animalNum": "25",
+      "animalName": "Gallina"
     }
   ]
 }
