@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T20:04:47.951Z",
+  "updatedAt": "2026-12-10T20:06:40.435Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -679,6 +679,18 @@
       "drawTime": "16:00",
       "animalNum": "25",
       "animalName": "Gallina"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "16:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "16:00",
+      "animalNum": "18",
+      "animalName": "Burro"
     }
   ]
 }
