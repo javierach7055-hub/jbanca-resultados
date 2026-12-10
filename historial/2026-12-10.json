@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T15:14:42.199Z",
+  "updatedAt": "2026-12-10T15:16:41.265Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -283,6 +283,18 @@
       "drawTime": "11:00",
       "animalNum": "04",
       "animalName": "Alacrán"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "11:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "11:00",
+      "animalNum": "19",
+      "animalName": "GRANADA"
     }
   ]
 }
