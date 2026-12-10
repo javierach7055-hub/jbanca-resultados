@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T19:14:38.840Z",
+  "updatedAt": "2026-12-10T19:16:36.422Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -625,6 +625,12 @@
       "drawTime": "15:00",
       "animalNum": "02",
       "animalName": "Toro"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "15:00",
+      "animalNum": "18",
+      "animalName": "AGUACATE"
     }
   ]
 }
