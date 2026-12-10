@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T12:32:34.707Z",
+  "updatedAt": "2026-12-10T12:34:46.682Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -37,6 +37,18 @@
       "drawTime": "08:15",
       "animalNum": "04",
       "animalName": "Alacran"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "08:30",
+      "animalNum": "64",
+      "animalName": "Gavilan"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "08:30",
+      "animalNum": "06",
+      "animalName": "Rana"
     }
   ]
 }
