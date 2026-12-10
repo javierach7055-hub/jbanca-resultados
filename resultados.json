@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-10T17:30:55.199Z",
+  "updatedAt": "2026-12-10T17:32:46.600Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -475,6 +475,12 @@
       "drawTime": "13:00",
       "animalNum": "24",
       "animalName": "PLÁTANO"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "13:30",
+      "animalNum": "88",
+      "animalName": "Erizo De Mar"
     }
   ]
 }
