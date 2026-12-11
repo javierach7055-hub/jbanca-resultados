@@ -1,12 +1,30 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T12:02:36.176Z",
+  "updatedAt": "2026-12-11T12:04:33.641Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
       "drawTime": "08:00",
       "animalNum": "27",
       "animalName": "Perro"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "08:00",
+      "animalNum": "00",
+      "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "08:00",
+      "animalNum": "53",
+      "animalName": "Caracol"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "08:00",
+      "animalNum": "00",
+      "animalName": "Ballena"
     }
   ]
 }
