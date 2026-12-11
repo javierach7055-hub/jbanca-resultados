@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T20:32:34.265Z",
+  "updatedAt": "2026-12-11T20:34:49.539Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -724,6 +724,18 @@
     },
     {
       "lotteryId": "guacharito_millonario",
+      "drawTime": "16:30",
+      "animalNum": "35",
+      "animalName": "Jirafa"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "16:30",
+      "animalNum": "18",
+      "animalName": "Burro"
+    },
+    {
+      "lotteryId": "el_granjazo",
       "drawTime": "16:30",
       "animalNum": "35",
       "animalName": "Jirafa"
