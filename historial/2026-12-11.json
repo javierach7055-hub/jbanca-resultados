@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T12:04:33.641Z",
+  "updatedAt": "2026-12-11T12:06:36.655Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -25,6 +25,12 @@
       "drawTime": "08:00",
       "animalNum": "00",
       "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "08:00",
+      "animalNum": "30",
+      "animalName": "Caiman"
     }
   ]
 }
