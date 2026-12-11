@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T21:32:39.422Z",
+  "updatedAt": "2026-12-11T21:34:41.871Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -817,6 +817,18 @@
       "drawTime": "17:30",
       "animalNum": "31",
       "animalName": "Lapa"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "17:30",
+      "animalNum": "33",
+      "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "17:30",
+      "animalNum": "36",
+      "animalName": "Culebra"
     }
   ]
 }
