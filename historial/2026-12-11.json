@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T18:34:40.934Z",
+  "updatedAt": "2026-12-11T18:36:43.275Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -565,6 +565,12 @@
       "drawTime": "14:30",
       "animalNum": "48",
       "animalName": "Puercoespin"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "19",
+      "animalName": "Chivo"
     }
   ]
 }
