@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T23:34:32.655Z",
+  "updatedAt": "2026-12-11T23:36:32.447Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -997,6 +997,18 @@
       "drawTime": "19:30",
       "animalNum": "45",
       "animalName": "Garza"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "19:30",
+      "animalNum": "05",
+      "animalName": "Leon"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "19:30",
+      "animalNum": "51",
+      "animalName": "Dragón"
     }
   ]
 }
