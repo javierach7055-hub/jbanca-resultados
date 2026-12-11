@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T12:32:33.143Z",
+  "updatedAt": "2026-12-11T12:34:38.548Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -43,6 +43,12 @@
       "drawTime": "08:30",
       "animalNum": "79",
       "animalName": "Calamar"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "08:30",
+      "animalNum": "33",
+      "animalName": "Pescado"
     }
   ]
 }
