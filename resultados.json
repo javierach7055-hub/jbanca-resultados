@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T16:08:45.994Z",
+  "updatedAt": "2026-12-11T16:10:52.833Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -373,6 +373,12 @@
       "drawTime": "12:00",
       "animalNum": "12",
       "animalName": "Caballo"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "12:00",
+      "animalNum": "25",
+      "animalName": "Gallina"
     }
   ]
 }
