@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updatedAt": "2026-12-11T00:02:44.220Z",
+  "updatedAt": "2026-12-11T00:04:36.228Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -1015,6 +1015,12 @@
       "drawTime": "20:00",
       "animalNum": "12",
       "animalName": "Caballo"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "20:00",
+      "animalNum": "23",
+      "animalName": "Cebra"
     }
   ]
 }
