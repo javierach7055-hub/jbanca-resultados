@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T23:00:52.899Z",
+  "updatedAt": "2026-12-11T23:02:38.059Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -917,6 +917,12 @@
     {
       "lotteryId": "el_granjazo",
       "drawTime": "18:30",
+      "animalNum": "36",
+      "animalName": "Culebra"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "19:00",
       "animalNum": "36",
       "animalName": "Culebra"
     }
