@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-11T21:16:34.902Z",
+  "updatedAt": "2026-12-11T21:19:11.091Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -803,6 +803,12 @@
     {
       "lotteryId": "ruleta_activa",
       "drawTime": "17:00",
+      "animalNum": "22",
+      "animalName": "Camello"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "17:15",
       "animalNum": "22",
       "animalName": "Camello"
     }
