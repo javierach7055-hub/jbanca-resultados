@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updatedAt": "2026-12-12T17:34:38.368Z",
+  "updatedAt": "2026-12-12T17:36:37.708Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -487,6 +487,12 @@
       "drawTime": "13:30",
       "animalNum": "41",
       "animalName": "Búfalo"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "13:30",
+      "animalNum": "02",
+      "animalName": "Toro"
     }
   ]
 }
