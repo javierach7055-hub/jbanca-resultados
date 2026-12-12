@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updatedAt": "2026-12-12T00:32:32.238Z",
+  "updatedAt": "2026-12-12T00:34:50.638Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -1027,6 +1027,12 @@
       "drawTime": "20:15",
       "animalNum": "42",
       "animalName": "Tucan"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "20:30",
+      "animalNum": "40",
+      "animalName": "Hipopótamo"
     }
   ]
 }
