@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updatedAt": "2026-12-14T19:36:35.971Z",
+  "updatedAt": "2026-12-14T19:38:38.536Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -643,6 +643,12 @@
       "drawTime": "15:30",
       "animalNum": "55",
       "animalName": "Oso Hormiguero"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "15:30",
+      "animalNum": "10",
+      "animalName": "Tigre"
     }
   ]
 }
