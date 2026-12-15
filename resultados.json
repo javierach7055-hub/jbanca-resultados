@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T19:04:33.741Z",
+  "updatedAt": "2026-12-15T19:06:38.323Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -613,6 +613,18 @@
       "drawTime": "15:00",
       "animalNum": "22",
       "animalName": "Camello"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "15:00",
+      "animalNum": "26",
+      "animalName": "Vaca"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "15:00",
+      "animalNum": "22",
+      "animalName": "AVELLANA"
     }
   ]
 }
