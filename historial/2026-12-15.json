@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T20:33:10.905Z",
+  "updatedAt": "2026-12-15T20:34:36.440Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -727,6 +727,18 @@
       "drawTime": "16:30",
       "animalNum": "48",
       "animalName": "Puercoespin"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "16:30",
+      "animalNum": "34",
+      "animalName": "Venado"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "16:30",
+      "animalNum": "61",
+      "animalName": "Turpial"
     }
   ]
 }
