@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updatedAt": "2026-12-15T15:02:35.907Z",
+  "updatedAt": "2026-12-15T15:04:35.757Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -241,6 +241,36 @@
       "drawTime": "11:00",
       "animalNum": "31",
       "animalName": "Lapa"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "11:00",
+      "animalNum": "10",
+      "animalName": "Tigre"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "11:00",
+      "animalNum": "48",
+      "animalName": "Puercoespin"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "11:00",
+      "animalNum": "01",
+      "animalName": "Carnero"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "11:00",
+      "animalNum": "67",
+      "animalName": "Avestruz"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "11:00",
+      "animalNum": "27",
+      "animalName": "Perro"
     }
   ]
 }
