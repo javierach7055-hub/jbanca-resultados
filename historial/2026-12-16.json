@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updatedAt": "2026-12-16T18:28:43.312Z",
+  "updatedAt": "2026-12-16T18:30:53.118Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -559,6 +559,12 @@
       "drawTime": "14:15",
       "animalNum": "67",
       "animalName": "Avestruz"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "14:30",
+      "animalNum": "76",
+      "animalName": "Rinoceronte"
     }
   ]
 }
