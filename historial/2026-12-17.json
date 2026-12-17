@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updatedAt": "2026-12-17T22:14:55.559Z",
+  "updatedAt": "2026-12-17T22:16:37.862Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -889,6 +889,18 @@
       "drawTime": "18:00",
       "animalNum": "29",
       "animalName": "Elefante"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "18:15",
+      "animalNum": "04",
+      "animalName": "Alacran"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "18:00",
+      "animalNum": "35",
+      "animalName": "PARCHITA"
     }
   ]
 }
