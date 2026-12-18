@@ -1,5 +1,12 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T12:01:01.058Z",
-  "results": []
+  "updatedAt": "2026-12-18T12:02:51.204Z",
+  "results": [
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "08:00",
+      "animalNum": "25",
+      "animalName": "Gallina"
+    }
+  ]
 }
