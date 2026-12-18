@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T18:31:01.102Z",
+  "updatedAt": "2026-12-18T18:32:40.169Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -559,6 +559,12 @@
       "drawTime": "14:15",
       "animalNum": "02",
       "animalName": "Toro"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "14:30",
+      "animalNum": "22",
+      "animalName": "Camello"
     }
   ]
 }
