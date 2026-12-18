@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T19:00:56.459Z",
+  "updatedAt": "2026-12-18T19:02:54.634Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -571,6 +571,24 @@
       "drawTime": "14:30",
       "animalNum": "25",
       "animalName": "Gallina"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "15:00",
+      "animalNum": "69",
+      "animalName": "Conejo"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "15:00",
+      "animalNum": "15",
+      "animalName": "Zorro"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "15:00",
+      "animalNum": "01",
+      "animalName": "Carnero"
     }
   ]
 }
