@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T23:36:46.205Z",
+  "updatedAt": "2026-12-18T23:38:46.489Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -1003,6 +1003,12 @@
       "drawTime": "19:30",
       "animalNum": "35",
       "animalName": "Jirafa"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "19:30",
+      "animalNum": "09",
+      "animalName": "Aguila"
     }
   ]
 }
