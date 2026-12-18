@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T21:10:46.338Z",
+  "updatedAt": "2026-12-18T21:12:48.400Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -793,6 +793,12 @@
       "drawTime": "17:00",
       "animalNum": "36",
       "animalName": "Culebra"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "17:00",
+      "animalNum": "21",
+      "animalName": "Gallo"
     }
   ]
 }
