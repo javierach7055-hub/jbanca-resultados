@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T18:14:46.232Z",
+  "updatedAt": "2026-12-18T18:16:47.045Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -541,6 +541,18 @@
       "drawTime": "14:00",
       "animalNum": "11",
       "animalName": "Gato"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "14:00",
+      "animalNum": "17",
+      "animalName": "Pavo"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "14:00",
+      "animalNum": "17",
+      "animalName": "MELOCOTÓN"
     }
   ]
 }
