@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T21:02:48.686Z",
+  "updatedAt": "2026-12-18T21:04:37.842Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -757,6 +757,18 @@
       "drawTime": "17:00",
       "animalNum": "47",
       "animalName": "Pavo Real"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "17:00",
+      "animalNum": "28",
+      "animalName": "Zamuro"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "17:00",
+      "animalNum": "29",
+      "animalName": "Elefante"
     }
   ]
 }
