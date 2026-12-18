@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T19:05:06.047Z",
+  "updatedAt": "2026-12-18T19:07:02.244Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -595,6 +595,18 @@
       "drawTime": "15:00",
       "animalNum": "0",
       "animalName": "Delfin"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "15:00",
+      "animalNum": "07",
+      "animalName": "Perico"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "15:00",
+      "animalNum": "20",
+      "animalName": "Cochino"
     }
   ]
 }
