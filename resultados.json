@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T22:30:43.595Z",
+  "updatedAt": "2026-12-18T22:33:02.276Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -901,6 +901,12 @@
       "drawTime": "18:15",
       "animalNum": "40",
       "animalName": "Avispa"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "18:30",
+      "animalNum": "48",
+      "animalName": "Puercoespin"
     }
   ]
 }
