@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updatedAt": "2026-12-19T23:02:35.908Z",
+  "updatedAt": "2026-12-19T23:04:57.277Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -937,6 +937,18 @@
       "drawTime": "19:00",
       "animalNum": "02",
       "animalName": "Toro"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "19:00",
+      "animalNum": "04",
+      "animalName": "Alacran"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "19:00",
+      "animalNum": "15",
+      "animalName": "Zorro"
     }
   ]
 }
