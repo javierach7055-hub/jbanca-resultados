@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T18:06:27.159Z",
+  "updatedAt": "2026-12-20T18:08:41.810Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -535,6 +535,24 @@
       "drawTime": "14:00",
       "animalNum": "0",
       "animalName": "GUANÁBANA"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "14:00",
+      "animalNum": "31",
+      "animalName": "Lapa"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "14:00",
+      "animalNum": "05",
+      "animalName": "Leon"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "14:00",
+      "animalNum": "0",
+      "animalName": "Delfin"
     }
   ]
 }
