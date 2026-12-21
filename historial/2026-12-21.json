@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T21:32:41.181Z",
+  "updatedAt": "2026-12-21T21:34:29.704Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -811,6 +811,18 @@
       "drawTime": "17:15",
       "animalNum": "02",
       "animalName": "Toro"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "17:30",
+      "animalNum": "26",
+      "animalName": "Vaca"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "17:30",
+      "animalNum": "12",
+      "animalName": "Caballo"
     }
   ]
 }
