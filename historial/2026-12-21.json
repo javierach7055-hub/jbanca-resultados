@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updatedAt": "2026-12-21T20:32:28.092Z",
+  "updatedAt": "2026-12-21T20:34:29.704Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -727,6 +727,18 @@
       "drawTime": "16:30",
       "animalNum": "62",
       "animalName": "Cachicamo"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "16:30",
+      "animalNum": "25",
+      "animalName": "Gallina"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "16:30",
+      "animalNum": "46",
+      "animalName": "Lobo"
     }
   ]
 }
