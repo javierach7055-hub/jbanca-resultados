@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T18:32:30.662Z",
+  "updatedAt": "2026-12-22T18:34:31.063Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -565,6 +565,12 @@
       "drawTime": "14:30",
       "animalNum": "96",
       "animalName": "Caballito De Mar"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "08",
+      "animalName": "Raton"
     }
   ]
 }
