@@ -1,5 +1,12 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T12:01:07.701Z",
-  "results": []
+  "updatedAt": "2026-12-22T12:02:34.702Z",
+  "results": [
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "08:00",
+      "animalNum": "23",
+      "animalName": "Cebra"
+    }
+  ]
 }
