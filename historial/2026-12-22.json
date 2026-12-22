@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T16:06:27.989Z",
+  "updatedAt": "2026-12-22T16:08:29.713Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -361,6 +361,24 @@
       "drawTime": "12:00",
       "animalNum": "00",
       "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "12:00",
+      "animalNum": "19",
+      "animalName": "Chivo"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "12:00",
+      "animalNum": "34",
+      "animalName": "Venado"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "12:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
     }
   ]
 }
