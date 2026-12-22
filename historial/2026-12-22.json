@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T15:04:31.180Z",
+  "updatedAt": "2026-12-22T15:06:43.360Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -253,6 +253,18 @@
       "drawTime": "11:00",
       "animalNum": "05",
       "animalName": "Leon"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "11:00",
+      "animalNum": "28",
+      "animalName": "Zamuro"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "11:00",
+      "animalNum": "22",
+      "animalName": "Camello"
     }
   ]
 }
