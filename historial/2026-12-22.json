@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T13:02:23.368Z",
+  "updatedAt": "2026-12-22T13:04:27.624Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -67,6 +67,18 @@
       "drawTime": "09:00",
       "animalNum": "55",
       "animalName": "Oso Hormiguero"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "09:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "09:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
     }
   ]
 }
