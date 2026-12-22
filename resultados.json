@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updatedAt": "2026-12-22T22:04:28.867Z",
+  "updatedAt": "2026-12-22T22:06:42.410Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -859,6 +859,18 @@
       "drawTime": "18:00",
       "animalNum": "13",
       "animalName": "Mono"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "18:00",
+      "animalNum": "18",
+      "animalName": "Burro"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "18:00",
+      "animalNum": "11",
+      "animalName": "Gato"
     }
   ]
 }
