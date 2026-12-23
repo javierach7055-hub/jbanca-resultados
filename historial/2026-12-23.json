@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T23:00:40.009Z",
+  "updatedAt": "2026-12-23T23:02:31.212Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -919,6 +919,30 @@
       "drawTime": "18:30",
       "animalNum": "42",
       "animalName": "Murcielago"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "19:00",
+      "animalNum": "66",
+      "animalName": "Lobo"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "19:00",
+      "animalNum": "34",
+      "animalName": "Venado"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "19:00",
+      "animalNum": "71",
+      "animalName": "Guacamaya"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "19:00",
+      "animalNum": "09",
+      "animalName": "águila"
     }
   ]
 }
