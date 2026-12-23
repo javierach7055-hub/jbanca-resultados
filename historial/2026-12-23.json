@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T19:32:27.374Z",
+  "updatedAt": "2026-12-23T19:34:50.103Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -643,6 +643,12 @@
       "drawTime": "15:30",
       "animalNum": "94",
       "animalName": "Paujil"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "15:30",
+      "animalNum": "13",
+      "animalName": "Mono"
     }
   ]
 }
