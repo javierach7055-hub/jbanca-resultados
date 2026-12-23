@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T15:04:31.759Z",
+  "updatedAt": "2026-12-23T15:06:26.947Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -277,6 +277,18 @@
       "drawTime": "11:00",
       "animalNum": "28",
       "animalName": "Zamuro"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "11:00",
+      "animalNum": "11",
+      "animalName": "Gato"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "11:00",
+      "animalNum": "17",
+      "animalName": "MELOCOTÓN"
     }
   ]
 }
