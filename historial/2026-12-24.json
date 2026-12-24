@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T16:30:36.315Z",
+  "updatedAt": "2026-12-24T16:32:23.442Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -379,6 +379,12 @@
       "drawTime": "12:15",
       "animalNum": "91",
       "animalName": "Morrocoy"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "12:30",
+      "animalNum": "55",
+      "animalName": "Oso Hormiguero"
     }
   ]
 }
