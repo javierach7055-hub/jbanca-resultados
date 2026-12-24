@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T19:32:24.293Z",
+  "updatedAt": "2026-12-24T19:34:28.943Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -583,6 +583,18 @@
       "drawTime": "15:15",
       "animalNum": "95",
       "animalName": "Escarabajo"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "15:30",
+      "animalNum": "51",
+      "animalName": "Pelicano"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "15:30",
+      "animalNum": "05",
+      "animalName": "Leon"
     }
   ]
 }
