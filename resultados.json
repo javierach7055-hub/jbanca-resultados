@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updatedAt": "2026-12-24T23:02:25.505Z",
+  "updatedAt": "2026-12-24T23:04:28.406Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -811,6 +811,24 @@
       "drawTime": "19:00",
       "animalNum": "55",
       "animalName": "Oso Hormiguero"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "19:00",
+      "animalNum": "21",
+      "animalName": "Gallo"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "19:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "19:00",
+      "animalNum": "19",
+      "animalName": "Chivo"
     }
   ]
 }
