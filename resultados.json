@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updatedAt": "2026-12-25T20:00:39.971Z",
+  "updatedAt": "2026-12-25T20:02:28.614Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -49,6 +49,12 @@
       "drawTime": "15:00",
       "animalNum": "04",
       "animalName": "Alacran"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "16:00",
+      "animalNum": "35",
+      "animalName": "Jirafa"
     }
   ]
 }
