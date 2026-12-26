@@ -1,5 +1,12 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T12:04:27.768Z",
-  "results": []
+  "updatedAt": "2026-12-26T12:06:30.096Z",
+  "results": [
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "08:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
+    }
+  ]
 }
