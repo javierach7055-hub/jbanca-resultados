@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T18:34:41.709Z",
+  "updatedAt": "2026-12-26T18:36:23.384Z",
   "results": [
     {
       "lotteryId": "la_granjita",
@@ -565,6 +565,12 @@
       "drawTime": "14:30",
       "animalNum": "15",
       "animalName": "Zorro"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "14:30",
+      "animalNum": "00",
+      "animalName": "Ballena"
     }
   ]
 }
