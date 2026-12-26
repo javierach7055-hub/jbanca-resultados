@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T19:02:33.837Z",
+  "updatedAt": "2026-12-26T19:04:38.450Z",
   "results": [
     {
       "lotteryId": "la_granjita",
@@ -589,6 +589,18 @@
       "drawTime": "15:00",
       "animalNum": "34",
       "animalName": "Venado"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "15:00",
+      "animalNum": "33",
+      "animalName": "Pescado"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "15:00",
+      "animalNum": "21",
+      "animalName": "Gallo"
     }
   ]
 }
