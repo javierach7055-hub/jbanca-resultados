@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T18:02:24.754Z",
+  "updatedAt": "2026-12-26T18:04:38.096Z",
   "results": [
     {
       "lotteryId": "la_granjita",
@@ -517,6 +517,18 @@
       "drawTime": "14:00",
       "animalNum": "11",
       "animalName": "Gato"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "14:00",
+      "animalNum": "04",
+      "animalName": "Alacran"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "14:00",
+      "animalNum": "04",
+      "animalName": "Alacrán"
     }
   ]
 }
