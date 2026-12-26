@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T12:42:34.348Z",
+  "updatedAt": "2026-12-26T12:44:25.743Z",
   "results": [
     {
       "lotteryId": "la_granjita",
@@ -31,6 +31,18 @@
       "drawTime": "08:30",
       "animalNum": "77",
       "animalName": "Pinguino"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "08:00",
+      "animalNum": "17",
+      "animalName": "Pavo"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "08:30",
+      "animalNum": "21",
+      "animalName": "Gallo"
     }
   ]
 }
