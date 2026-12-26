@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T14:06:26.135Z",
+  "updatedAt": "2026-12-26T14:08:21.916Z",
   "results": [
     {
       "lotteryId": "la_granjita",
@@ -193,6 +193,18 @@
       "drawTime": "10:00",
       "animalNum": "08",
       "animalName": "LIMÓN"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "10:00",
+      "animalNum": "30",
+      "animalName": "Caiman"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "10:00",
+      "animalNum": "31",
+      "animalName": "Lapa"
     }
   ]
 }
