@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T13:32:44.532Z",
+  "updatedAt": "2026-12-27T13:34:24.923Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -119,6 +119,24 @@
     {
       "lotteryId": "selva_plus",
       "drawTime": "09:15",
+      "animalNum": "21",
+      "animalName": "Gallo"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "09:30",
+      "animalNum": "65",
+      "animalName": "Arana"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "09:30",
+      "animalNum": "0",
+      "animalName": "Delfin"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "09:30",
       "animalNum": "21",
       "animalName": "Gallo"
     }
