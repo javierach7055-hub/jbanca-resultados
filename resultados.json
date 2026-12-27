@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-27T00:02:23.728Z",
+  "updatedAt": "2026-12-27T00:04:26.056Z",
   "results": [
     {
       "lotteryId": "la_granjita",
@@ -1003,6 +1003,12 @@
       "drawTime": "20:00",
       "animalNum": "00",
       "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "20:00",
+      "animalNum": "37",
+      "animalName": "Mariposa"
     }
   ]
 }
