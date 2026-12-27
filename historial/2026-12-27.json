@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T18:04:39.716Z",
+  "updatedAt": "2026-12-27T18:06:24.478Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -523,6 +523,30 @@
       "drawTime": "14:00",
       "animalNum": "35",
       "animalName": "Jirafa"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "14:00",
+      "animalNum": "16",
+      "animalName": "Oso"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "14:00",
+      "animalNum": "12",
+      "animalName": "Caballo"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "14:00",
+      "animalNum": "04",
+      "animalName": "Alacran"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "14:00",
+      "animalNum": "03",
+      "animalName": "TAMARINDO"
     }
   ]
 }
