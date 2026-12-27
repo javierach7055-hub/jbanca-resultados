@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updatedAt": "2026-12-27T15:04:31.000Z",
+  "updatedAt": "2026-12-27T15:06:22.990Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -283,6 +283,12 @@
       "drawTime": "11:00",
       "animalNum": "07",
       "animalName": "Perico"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "11:00",
+      "animalNum": "36",
+      "animalName": "KIWI"
     }
   ]
 }
