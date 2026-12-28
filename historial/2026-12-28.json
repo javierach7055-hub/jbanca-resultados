@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T14:30:32.804Z",
+  "updatedAt": "2026-12-28T14:32:26.342Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -211,6 +211,12 @@
       "drawTime": "10:15",
       "animalNum": "05",
       "animalName": "Leon"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "10:30",
+      "animalNum": "16",
+      "animalName": "Oso"
     }
   ]
 }
