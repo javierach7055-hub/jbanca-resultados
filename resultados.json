@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T20:02:30.796Z",
+  "updatedAt": "2026-12-28T20:04:36.781Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -667,6 +667,18 @@
       "drawTime": "16:00",
       "animalNum": "00",
       "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "16:00",
+      "animalNum": "11",
+      "animalName": "Gato"
+    },
+    {
+      "lotteryId": "granja_millonaria",
+      "drawTime": "16:00",
+      "animalNum": "08",
+      "animalName": "Raton"
     }
   ]
 }
