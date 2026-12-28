@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T18:04:32.079Z",
+  "updatedAt": "2026-12-28T18:06:32.778Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -541,6 +541,18 @@
       "drawTime": "14:00",
       "animalNum": "18",
       "animalName": "Burro"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "14:00",
+      "animalNum": "07",
+      "animalName": "Perico"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "14:00",
+      "animalNum": "0",
+      "animalName": "GUANÁBANA"
     }
   ]
 }
