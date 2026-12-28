@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T23:28:29.355Z",
+  "updatedAt": "2026-12-28T23:30:44.283Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -991,6 +991,12 @@
       "drawTime": "19:15",
       "animalNum": "49",
       "animalName": "Pereza"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "19:30",
+      "animalNum": "11",
+      "animalName": "Gato"
     }
   ]
 }
