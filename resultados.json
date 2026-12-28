@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T13:18:26.601Z",
+  "updatedAt": "2026-12-28T13:20:33.340Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -115,6 +115,12 @@
       "drawTime": "09:00",
       "animalNum": "35",
       "animalName": "PARCHITA"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "09:15",
+      "animalNum": "07",
+      "animalName": "Perico"
     }
   ]
 }
