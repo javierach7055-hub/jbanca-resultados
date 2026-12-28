@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T16:16:31.639Z",
+  "updatedAt": "2026-12-28T16:18:40.899Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -385,6 +385,12 @@
       "drawTime": "12:00",
       "animalNum": "00",
       "animalName": "Ballena"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "12:15",
+      "animalNum": "38",
+      "animalName": "Bufalo"
     }
   ]
 }
