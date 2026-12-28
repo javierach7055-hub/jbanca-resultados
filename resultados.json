@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T15:06:46.843Z",
+  "updatedAt": "2026-12-28T15:08:24.791Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -289,6 +289,12 @@
       "drawTime": "11:00",
       "animalNum": "31",
       "animalName": "LECHOSA"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "11:00",
+      "animalNum": "30",
+      "animalName": "Caiman"
     }
   ]
 }
