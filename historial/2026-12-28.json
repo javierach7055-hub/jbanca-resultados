@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T23:02:30.362Z",
+  "updatedAt": "2026-12-28T23:04:56.861Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -925,6 +925,18 @@
       "drawTime": "19:00",
       "animalNum": "0",
       "animalName": "Delfin"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "19:00",
+      "animalNum": "04",
+      "animalName": "Alacrán"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "19:00",
+      "animalNum": "30",
+      "animalName": "Caimán"
     }
   ]
 }
