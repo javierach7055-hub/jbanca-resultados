@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T17:32:45.830Z",
+  "updatedAt": "2026-12-28T17:34:23.915Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -481,6 +481,18 @@
       "drawTime": "13:00",
       "animalNum": "00",
       "animalName": "NÍSPERO"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "13:30",
+      "animalNum": "09",
+      "animalName": "Aguila"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "13:30",
+      "animalNum": "61",
+      "animalName": "Turpial"
     }
   ]
 }
