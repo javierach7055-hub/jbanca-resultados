@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T23:32:29.010Z",
+  "updatedAt": "2026-12-28T23:34:48.075Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -997,6 +997,12 @@
       "drawTime": "19:30",
       "animalNum": "11",
       "animalName": "Gato"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "19:30",
+      "animalNum": "60",
+      "animalName": "Tiburón"
     }
   ]
 }
