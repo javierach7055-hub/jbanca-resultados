@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T15:30:42.013Z",
+  "updatedAt": "2026-12-28T15:32:26.599Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -301,6 +301,18 @@
       "drawTime": "11:15",
       "animalNum": "95",
       "animalName": "Escarabajo"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "11:30",
+      "animalNum": "03",
+      "animalName": "Ciempies"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "11:30",
+      "animalNum": "03",
+      "animalName": "Ciempies"
     }
   ]
 }
