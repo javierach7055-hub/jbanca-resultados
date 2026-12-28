@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T14:04:27.099Z",
+  "updatedAt": "2026-12-28T14:06:25.334Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -187,6 +187,18 @@
       "drawTime": "10:00",
       "animalNum": "25",
       "animalName": "Gallina"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "10:00",
+      "animalNum": "30",
+      "animalName": "Caiman"
+    },
+    {
+      "lotteryId": "fruita_gana",
+      "drawTime": "10:00",
+      "animalNum": "19",
+      "animalName": "GRANADA"
     }
   ]
 }
