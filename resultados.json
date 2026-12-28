@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updatedAt": "2026-12-28T17:08:28.871Z",
+  "updatedAt": "2026-12-28T17:10:30.451Z",
   "results": [
     {
       "lotteryId": "lotto_activo",
@@ -463,6 +463,12 @@
       "drawTime": "13:00",
       "animalNum": "34",
       "animalName": "Venado"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "13:00",
+      "animalNum": "17",
+      "animalName": "Pavo"
     }
   ]
 }
