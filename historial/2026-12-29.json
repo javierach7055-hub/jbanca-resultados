@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T21:24:25.680Z",
+  "updatedAt": "2026-12-29T21:26:30.739Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -805,6 +805,12 @@
       "drawTime": "17:00",
       "animalNum": "17",
       "animalName": "MELOCOTÓN"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "17:15",
+      "animalNum": "88",
+      "animalName": "Erizo De Mar"
     }
   ]
 }
