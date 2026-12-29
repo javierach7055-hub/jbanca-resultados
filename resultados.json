@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T17:00:36.223Z",
+  "updatedAt": "2026-12-29T17:02:27.492Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -409,6 +409,18 @@
       "drawTime": "12:30",
       "animalNum": "65",
       "animalName": "Gorila"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "13:00",
+      "animalNum": "03",
+      "animalName": "Ciempies"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "13:00",
+      "animalNum": "36",
+      "animalName": "Culebra"
     }
   ]
 }
