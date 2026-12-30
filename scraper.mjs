@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const GRANJA_OFICIAL_URL = 'https://granjamillonaria.com/hoy';
+const RESULTADOS365_URL = 'https://resultados365.com/';
 
 const LOTTERY_SOURCES = [
   // 9 loterías originales (LoteriaDeHoy)
@@ -15,7 +16,7 @@ const LOTTERY_SOURCES = [
   { id: 'chance_animalitos', source: 'loteriadehoy', slug: 'chanceconanimalitos' },
   { id: 'ruleta_activa', source: 'loteriadehoy', slug: 'ruletaactiva' },
 
-  // Loto Chaima y Granja Millonaria (con respaldo oficial en granjamillonaria.com/hoy)
+  // Loto Chaima y Granja Millonaria (con respaldo oficial en granjamillonaria.com/hoy + resultados365)
   { id: 'loto_chaima', source: 'loteriadehoy', slug: 'lotochaima' },
   {
     id: 'granja_millonaria',
@@ -24,7 +25,7 @@ const LOTTERY_SOURCES = [
     useGranjaOficial: true
   },
 
-  // Loterías en LottoResultados (el_granjazo con respaldo oficial en granjamillonaria.com/hoy)
+  // Loterías en LottoResultados (el_granjazo con respaldo oficial en granjamillonaria.com/hoy + resultados365)
   { id: 'condor_gana', source: 'lottoresultados', url: 'https://www.lottoresultados.com/resultados/animalitos/condor-gana' },
   { id: 'tropi_gana', source: 'lottoresultados', url: 'https://www.lottoresultados.com/resultados/animalitos/tropi-gana' },
   {
@@ -70,9 +71,10 @@ function normalizeAnimalNum(rawNum, lotteryId = '') {
 
 function extractTime24(rawLine) {
   const clean = String(rawLine || '').replace(/^#+\s*/, '').trim().toUpperCase();
-  const match = clean.match(/(\d{1,2}):(\d{2})\s*(AM|PM)\b/);
+  const match = clean.match(/(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\b/);
   if (!match) return null;
-  const [, rawH, min, meridiem] = match;
+  const [, rawH, rawMin, meridiem] = match;
+  const min = rawMin || '00';
   let hour = parseInt(rawH, 10);
   if (meridiem === 'PM' && hour < 12) hour += 12;
   if (meridiem === 'AM' && hour === 12) hour = 0;
@@ -113,84 +115,113 @@ async function fetchJinaRaw(targetUrl, extraHeaders = {}) {
   return await res.text();
 }
 
-// Parser Oficial: granjamillonaria.com/hoy (extrae GM Animalitos y GM Granjazo)
+// Parser Oficial + Respaldo 365 para GM Animalitos (granja_millonaria) y GM Granjazo (el_granjazo)
 async function fetchFromGranjaMillonariaOficial(shortDateVE) {
   const byLottery = {
     granja_millonaria: [],
     el_granjazo: []
   };
 
-  // Probamos con espera de renderizado en Jina para evitar capturar "00:00 AM" / "Cargando resultados..."
+  // 1) Intento principal: granjamillonaria.com/hoy vía Jina esperando renderizado SPA
   let text = await fetchJinaRaw(GRANJA_OFICIAL_URL, {
-    'X-Wait-For-Selector': 'img[alt*="00"], img[alt*="01"], img[alt*="02"], img[alt*="10"], img[alt*="20"], img[alt*="30"], img[alt*="40"]',
-    'X-Timeout': '15'
+    'X-Wait-For-Selector': 'img[alt*="0"], img[alt*="1"], img[alt*="2"], img[alt*="3"], img[alt*="4"], img[alt*="5"], img[alt*="6"], img[alt*="7"]',
+    'X-Timeout': '20'
   });
 
-  if (!text || (!text.includes(shortDateVE) && text.includes('00:00 AM'))) {
-    await sleep(1500);
-    text = await fetchJinaRaw(GRANJA_OFICIAL_URL);
-  }
+  if (text && (!text.includes('00:00 AM Nro: 00000') || text.includes(shortDateVE))) {
+    const dateIdx = text.lastIndexOf(shortDateVE);
+    const relevantText = dateIdx !== -1 ? text.slice(dateIdx) : text;
+    const lines = relevantText.split('\n').map((l) => l.trim()).filter(Boolean);
 
-  if (!text) return byLottery;
-
-  // Si la página todavía muestra el placeholder inicial sin fecha real, abortamos para no guardar basura
-  if (text.includes('00:00 AM Nro: 00000') && !text.includes(shortDateVE)) {
-    console.warn('granjamillonaria.com/hoy devolvió estado inicial sin cargar datos del cliente.');
-    return byLottery;
-  }
-
-  // Tomamos desde la última aparición de la fecha actual (ej. 30/12/26) para saltar los placeholders superiores
-  const dateIdx = text.lastIndexOf(shortDateVE);
-  const relevantText = dateIdx !== -1 ? text.slice(dateIdx) : text;
-
-  const lines = relevantText
-    .split('\n')
-    .map((l) => l.trim())
-    .filter(Boolean);
-
-  let currentLottery = null;
-
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i];
-
-    // Detectamos sección por logo o por rango de horarios característicos
-    if (line.includes('![GM Animalitos]') || /\b09:00\s*AM\b/i.test(line)) {
+    let currentLottery = null;
+    for (const line of lines) {
       if (line.includes('![GM Animalitos]')) {
         currentLottery = 'granja_millonaria';
         continue;
       }
-      if (!currentLottery) currentLottery = 'granja_millonaria';
-    }
-    if (line.includes('![GM Granjazo]') || /\b09:30\s*AM\b/i.test(line)) {
       if (line.includes('![GM Granjazo]')) {
         currentLottery = 'el_granjazo';
         continue;
       }
-      if (currentLottery === 'granja_millonaria') currentLottery = 'el_granjazo';
+      if (line.includes('Pendiente') || line.includes('00:00 AM') || line.includes('PRÓXIMO')) continue;
+
+      // Formato renderizado: "1. ![10 Tigre](https://...) 09:00 AM Nro: 14431"
+      const match = line.match(/!\[(\d{1,2})\s+([^\]]+)\]\([^)]+\)\s*(\d{1,2}:\d{2}\s*(?:AM|PM))/i);
+      if (!match) continue;
+
+      const [, rawNum, rawName, rawTime] = match;
+      const drawTime = extractTime24(rawTime);
+      if (!drawTime) continue;
+
+      const detectedLottery = drawTime.endsWith(':30') ? 'el_granjazo' : 'granja_millonaria';
+      const targetLottery = currentLottery || detectedLottery;
+      const normalized = normalizeAnimalNum(rawNum, targetLottery);
+
+      if (normalized !== null) {
+        byLottery[targetLottery].push({
+          lotteryId: targetLottery,
+          drawTime,
+          animalNum: normalized,
+          animalName: rawName.trim()
+        });
+      }
     }
+  }
 
-    if (line.includes('Pendiente') || line.includes('00:00 AM') || line.includes('PRÓXIMO')) continue;
+  // 2) Respaldo secundario si granjamillonaria.com/hoy aún devolvió estado vacío (00:00 AM): resultados365.com
+  if (byLottery.granja_millonaria.length === 0 || byLottery.el_granjazo.length === 0) {
+    console.log('Consultando respaldo resultados365.com para Granja Millonaria y El Granjazo...');
+    let r365 = await fetchHtmlDirect(RESULTADOS365_URL);
+    if (!r365) r365 = await fetchJinaRaw(RESULTADOS365_URL);
 
-    // Formato renderizado: "1. ![10 Tigre](https://...) 09:00 AM Nro: 14431"
-    const match = line.match(/!\[(\d{1,2})\s+([^\]]+)\]\([^)]+\)\s*(\d{1,2}:\d{2}\s*(?:AM|PM))/i);
-    if (!match) continue;
+    if (r365) {
+      const plain = r365
+        .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+        .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ');
 
-    const [, rawNum, rawName, rawTime] = match;
-    const drawTime = extractTime24(rawTime);
-    if (!drawTime) continue;
+      // Extraer bloque "Granja Millonaria Resultados de Hoy ... Lotto Activo"
+      if (byLottery.granja_millonaria.length === 0) {
+        const gmBlock = plain.match(/Granja Millonaria Resultados de Hoy([\s\S]{1,1200}?)(?:Lotto Activo|Resultados de|$)/i);
+        if (gmBlock) {
+          const itemRegex = /(\d{1,2})\s+([A-Za-zÁÉÍÓÚáéíóúÑñ]+)\s+(\d{1,2}(?::\d{2})?\s*(?:Am|Pm|AM|PM))/g;
+          let m;
+          while ((m = itemRegex.exec(gmBlock[1])) !== null) {
+            const drawTime = extractTime24(m[3]);
+            const normalized = normalizeAnimalNum(m[1], 'granja_millonaria');
+            if (drawTime && normalized !== null) {
+              byLottery.granja_millonaria.push({
+                lotteryId: 'granja_millonaria',
+                drawTime,
+                animalNum: normalized,
+                animalName: m[2].trim()
+              });
+            }
+          }
+        }
+      }
 
-    // Determinamos lotería por la hora (:00 = Granja Millonaria, :30 = El Granjazo) como respaldo seguro
-    const detectedLottery = drawTime.endsWith(':30') ? 'el_granjazo' : 'granja_millonaria';
-    const targetLottery = currentLottery || detectedLottery;
-    const normalized = normalizeAnimalNum(rawNum, targetLottery);
-
-    if (normalized !== null) {
-      byLottery[targetLottery].push({
-        lotteryId: targetLottery,
-        drawTime,
-        animalNum: normalized,
-        animalName: rawName.trim()
-      });
+      // Extraer bloque "El Granjazo Resultados de Hoy ... Granja Millonaria"
+      if (byLottery.el_granjazo.length === 0) {
+        const gzBlock = plain.match(/El Granjazo Resultados de Hoy([\s\S]{1,1200}?)(?:Granja Millonaria Resultados|Lotto Activo|$)/i);
+        if (gzBlock) {
+          const itemRegex = /(\d{1,2})\s+([A-Za-zÁÉÍÓÚáéíóúÑñ]+)\s+(\d{1,2}:\d{2}\s*(?:Am|Pm|AM|PM))/g;
+          let m;
+          while ((m = itemRegex.exec(gzBlock[1])) !== null) {
+            const drawTime = extractTime24(m[3]);
+            const normalized = normalizeAnimalNum(m[1], 'el_granjazo');
+            if (drawTime && normalized !== null) {
+              byLottery.el_granjazo.push({
+                lotteryId: 'el_granjazo',
+                drawTime,
+                animalNum: normalized,
+                animalName: m[2].trim()
+              });
+            }
+          }
+        }
+      }
     }
   }
 
@@ -396,12 +427,12 @@ async function run() {
     }
   }
 
-  // Consultamos la página oficial de Granja Millonaria (cubre GM Animalitos y GM Granjazo)
+  // Consultamos la página oficial de Granja Millonaria + respaldo resultados365
   let granjaOficialCache = null;
   try {
     granjaOficialCache = await fetchFromGranjaMillonariaOficial(shortDateVE);
     console.log(
-      `Oficial GranjaMillonaria: animalitos=${granjaOficialCache.granja_millonaria.length}, granjazo=${granjaOficialCache.el_granjazo.length}`
+      `Oficial/Respaldo GranjaMillonaria: animalitos=${granjaOficialCache.granja_millonaria.length}, granjazo=${granjaOficialCache.el_granjazo.length}`
     );
   } catch (err) {
     console.warn('Error en granjamillonaria.com/hoy:', err.message);
@@ -418,7 +449,6 @@ async function run() {
         items = await fetchFromTuAzarFrutas(src.id, src.url);
       }
 
-      // Mezclamos con los resultados oficiales de granjamillonaria.com/hoy si aplica
       if (src.useGranjaOficial && granjaOficialCache && Array.isArray(granjaOficialCache[src.id])) {
         const mergedByTime = new Map();
         for (const it of items) mergedByTime.set(it.drawTime, it);
