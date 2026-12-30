@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T15:14:27.037Z",
+  "updatedAt": "2026-12-30T15:16:31.015Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -259,6 +259,12 @@
       "drawTime": "11:00",
       "animalNum": "23",
       "animalName": "PIÑA"
+    },
+    {
+      "lotteryId": "ruleta_activa",
+      "drawTime": "11:00",
+      "animalNum": "0",
+      "animalName": "Delfin"
     }
   ]
 }
