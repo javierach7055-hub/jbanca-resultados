@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const GRANJA_OFICIAL_URL = 'https://www.granjamillonaria.com/hoy';
+const GRANJA_OFICIAL_URL = 'https://granjamillonaria.com/hoy';
 
 const LOTTERY_SOURCES = [
   // 9 loterías originales (LoteriaDeHoy)
@@ -15,7 +15,7 @@ const LOTTERY_SOURCES = [
   { id: 'chance_animalitos', source: 'loteriadehoy', slug: 'chanceconanimalitos' },
   { id: 'ruleta_activa', source: 'loteriadehoy', slug: 'ruletaactiva' },
 
-  // 2 loterías nuevas en LoteriaDeHoy (con respaldo oficial en granjamillonaria.com/hoy)
+  // Loto Chaima y Granja Millonaria (con respaldo oficial en granjamillonaria.com/hoy)
   { id: 'loto_chaima', source: 'loteriadehoy', slug: 'lotochaima' },
   {
     id: 'granja_millonaria',
@@ -24,7 +24,7 @@ const LOTTERY_SOURCES = [
     useGranjaOficial: true
   },
 
-  // 3 loterías nuevas en LottoResultados (el_granjazo con respaldo oficial en granjamillonaria.com/hoy)
+  // Loterías en LottoResultados (el_granjazo con respaldo oficial en granjamillonaria.com/hoy)
   { id: 'condor_gana', source: 'lottoresultados', url: 'https://www.lottoresultados.com/resultados/animalitos/condor-gana' },
   { id: 'tropi_gana', source: 'lottoresultados', url: 'https://www.lottoresultados.com/resultados/animalitos/tropi-gana' },
   {
@@ -97,12 +97,13 @@ async function fetchHtmlDirect(targetUrl) {
   return await res.text();
 }
 
-async function fetchJinaRaw(targetUrl) {
+async function fetchJinaRaw(targetUrl, extraHeaders = {}) {
   const jinaUrl = `https://r.jina.ai/${targetUrl}`;
   const res = await fetch(jinaUrl, {
     headers: {
       'Accept': 'text/plain',
-      'X-No-Cache': 'true'
+      'X-No-Cache': 'true',
+      ...extraHeaders
     }
   });
   if (!res.ok) {
@@ -114,16 +115,32 @@ async function fetchJinaRaw(targetUrl) {
 
 // Parser Oficial: granjamillonaria.com/hoy (extrae GM Animalitos y GM Granjazo)
 async function fetchFromGranjaMillonariaOficial(shortDateVE) {
-  const text = await fetchJinaRaw(GRANJA_OFICIAL_URL);
   const byLottery = {
     granja_millonaria: [],
     el_granjazo: []
   };
 
+  // Probamos con espera de renderizado en Jina para evitar capturar "00:00 AM" / "Cargando resultados..."
+  let text = await fetchJinaRaw(GRANJA_OFICIAL_URL, {
+    'X-Wait-For-Selector': 'img[alt*="00"], img[alt*="01"], img[alt*="02"], img[alt*="10"], img[alt*="20"], img[alt*="30"], img[alt*="40"]',
+    'X-Timeout': '15'
+  });
+
+  if (!text || (!text.includes(shortDateVE) && text.includes('00:00 AM'))) {
+    await sleep(1500);
+    text = await fetchJinaRaw(GRANJA_OFICIAL_URL);
+  }
+
   if (!text) return byLottery;
 
-  // Nos quedamos con el bloque donde ya cargó la fecha real (ej. 30/12/26)
-  const dateIdx = text.indexOf(shortDateVE);
+  // Si la página todavía muestra el placeholder inicial sin fecha real, abortamos para no guardar basura
+  if (text.includes('00:00 AM Nro: 00000') && !text.includes(shortDateVE)) {
+    console.warn('granjamillonaria.com/hoy devolvió estado inicial sin cargar datos del cliente.');
+    return byLottery;
+  }
+
+  // Tomamos desde la última aparición de la fecha actual (ej. 30/12/26) para saltar los placeholders superiores
+  const dateIdx = text.lastIndexOf(shortDateVE);
   const relevantText = dateIdx !== -1 ? text.slice(dateIdx) : text;
 
   const lines = relevantText
@@ -133,18 +150,26 @@ async function fetchFromGranjaMillonariaOficial(shortDateVE) {
 
   let currentLottery = null;
 
-  for (const line of lines) {
-    if (line.includes('![GM Animalitos]')) {
-      currentLottery = 'granja_millonaria';
-      continue;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+
+    // Detectamos sección por logo o por rango de horarios característicos
+    if (line.includes('![GM Animalitos]') || /\b09:00\s*AM\b/i.test(line)) {
+      if (line.includes('![GM Animalitos]')) {
+        currentLottery = 'granja_millonaria';
+        continue;
+      }
+      if (!currentLottery) currentLottery = 'granja_millonaria';
     }
-    if (line.includes('![GM Granjazo]')) {
-      currentLottery = 'el_granjazo';
-      continue;
+    if (line.includes('![GM Granjazo]') || /\b09:30\s*AM\b/i.test(line)) {
+      if (line.includes('![GM Granjazo]')) {
+        currentLottery = 'el_granjazo';
+        continue;
+      }
+      if (currentLottery === 'granja_millonaria') currentLottery = 'el_granjazo';
     }
 
-    if (!currentLottery) continue;
-    if (line.includes('Pendiente') || line.includes('00:00 AM')) continue;
+    if (line.includes('Pendiente') || line.includes('00:00 AM') || line.includes('PRÓXIMO')) continue;
 
     // Formato renderizado: "1. ![10 Tigre](https://...) 09:00 AM Nro: 14431"
     const match = line.match(/!\[(\d{1,2})\s+([^\]]+)\]\([^)]+\)\s*(\d{1,2}:\d{2}\s*(?:AM|PM))/i);
@@ -152,11 +177,16 @@ async function fetchFromGranjaMillonariaOficial(shortDateVE) {
 
     const [, rawNum, rawName, rawTime] = match;
     const drawTime = extractTime24(rawTime);
-    const normalized = normalizeAnimalNum(rawNum, currentLottery);
+    if (!drawTime) continue;
 
-    if (drawTime && normalized !== null) {
-      byLottery[currentLottery].push({
-        lotteryId: currentLottery,
+    // Determinamos lotería por la hora (:00 = Granja Millonaria, :30 = El Granjazo) como respaldo seguro
+    const detectedLottery = drawTime.endsWith(':30') ? 'el_granjazo' : 'granja_millonaria';
+    const targetLottery = currentLottery || detectedLottery;
+    const normalized = normalizeAnimalNum(rawNum, targetLottery);
+
+    if (normalized !== null) {
+      byLottery[targetLottery].push({
+        lotteryId: targetLottery,
         drawTime,
         animalNum: normalized,
         animalName: rawName.trim()
@@ -370,6 +400,9 @@ async function run() {
   let granjaOficialCache = null;
   try {
     granjaOficialCache = await fetchFromGranjaMillonariaOficial(shortDateVE);
+    console.log(
+      `Oficial GranjaMillonaria: animalitos=${granjaOficialCache.granja_millonaria.length}, granjazo=${granjaOficialCache.el_granjazo.length}`
+    );
   } catch (err) {
     console.warn('Error en granjamillonaria.com/hoy:', err.message);
   }
