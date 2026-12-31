@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updatedAt": "2026-12-31T15:02:38.616Z",
+  "updatedAt": "2026-12-31T15:04:43.528Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -259,6 +259,18 @@
       "drawTime": "11:00",
       "animalNum": "25",
       "animalName": "Gallina"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "11:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "la_granjita",
+      "drawTime": "11:00",
+      "animalNum": "0",
+      "animalName": "Delfin"
     }
   ]
 }
