@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T18:00:56.199Z",
+  "updatedAt": "2027-01-01T18:02:46.383Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -37,6 +37,12 @@
       "drawTime": "13:00",
       "animalNum": "36",
       "animalName": "Culebra"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "14:00",
+      "animalNum": "01",
+      "animalName": "Carnero"
     }
   ]
 }
