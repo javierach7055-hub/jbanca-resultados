@@ -1,5 +1,12 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T12:00:45.522Z",
-  "results": []
+  "updatedAt": "2027-01-01T12:02:39.935Z",
+  "results": [
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "08:00",
+      "animalNum": "05",
+      "animalName": "Leon"
+    }
+  ]
 }
