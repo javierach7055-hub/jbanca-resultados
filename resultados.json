@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T22:00:55.220Z",
+  "updatedAt": "2027-01-01T22:02:46.727Z",
   "results": [
     {
       "lotteryId": "lotto_rd",
@@ -61,6 +61,12 @@
       "drawTime": "17:00",
       "animalNum": "10",
       "animalName": "Tigre"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "18:00",
+      "animalNum": "31",
+      "animalName": "Lapa"
     }
   ]
 }
