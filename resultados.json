@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T14:34:35.734Z",
+  "updatedAt": "2027-01-02T14:36:42.119Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -223,6 +223,12 @@
       "drawTime": "10:30",
       "animalNum": "18",
       "animalName": "Burro"
+    },
+    {
+      "lotteryId": "el_granjazo",
+      "drawTime": "10:30",
+      "animalNum": "38",
+      "animalName": "Conejo"
     }
   ]
 }
