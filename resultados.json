@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T12:32:38.206Z",
+  "updatedAt": "2027-01-02T12:34:39.377Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -43,6 +43,12 @@
       "drawTime": "08:30",
       "animalNum": "59",
       "animalName": "Pantera"
+    },
+    {
+      "lotteryId": "lotto_internacional",
+      "drawTime": "08:30",
+      "animalNum": "23",
+      "animalName": "Cebra"
     }
   ]
 }
