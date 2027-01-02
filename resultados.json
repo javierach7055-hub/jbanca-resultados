@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T15:30:50.112Z",
+  "updatedAt": "2027-01-02T15:32:33.411Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -301,6 +301,12 @@
       "drawTime": "11:15",
       "animalNum": "27",
       "animalName": "Perro"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "11:30",
+      "animalNum": "07",
+      "animalName": "Perico"
     }
   ]
 }
