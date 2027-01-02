@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T16:02:47.156Z",
+  "updatedAt": "2027-01-02T16:04:40.768Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -319,6 +319,42 @@
       "drawTime": "11:30",
       "animalNum": "61",
       "animalName": "Turpial"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "12:00",
+      "animalNum": "51",
+      "animalName": "Pelicano"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "12:00",
+      "animalNum": "29",
+      "animalName": "Elefante"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "12:00",
+      "animalNum": "16",
+      "animalName": "Oso"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "12:00",
+      "animalNum": "39",
+      "animalName": "Lechuza"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "12:00",
+      "animalNum": "0",
+      "animalName": "Delfín"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "12:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
     }
   ]
 }
