@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T16:30:47.011Z",
+  "updatedAt": "2027-01-02T16:32:42.091Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -391,6 +391,12 @@
       "drawTime": "12:15",
       "animalNum": "20",
       "animalName": "Cochino"
+    },
+    {
+      "lotteryId": "guacharito_millonario",
+      "drawTime": "12:30",
+      "animalNum": "96",
+      "animalName": "Caballito De Mar"
     }
   ]
 }
