@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T16:16:47.354Z",
+  "updatedAt": "2027-01-02T16:18:36.533Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -385,6 +385,12 @@
       "drawTime": "12:00",
       "animalNum": "02",
       "animalName": "GUAYABA"
+    },
+    {
+      "lotteryId": "selva_plus",
+      "drawTime": "12:15",
+      "animalNum": "20",
+      "animalName": "Cochino"
     }
   ]
 }
