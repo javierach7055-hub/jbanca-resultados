@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T14:00:49.487Z",
+  "updatedAt": "2027-01-02T14:02:35.251Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -139,6 +139,24 @@
       "drawTime": "09:30",
       "animalNum": "64",
       "animalName": "Hormiga"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "10:00",
+      "animalNum": "52",
+      "animalName": "Pulpo"
+    },
+    {
+      "lotteryId": "lotto_rd",
+      "drawTime": "10:00",
+      "animalNum": "05",
+      "animalName": "Leon"
+    },
+    {
+      "lotteryId": "loto_chaima",
+      "drawTime": "10:00",
+      "animalNum": "43",
+      "animalName": "Mariposa"
     }
   ]
 }
