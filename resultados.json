@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T14:02:35.251Z",
+  "updatedAt": "2027-01-02T14:04:32.826Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -157,6 +157,24 @@
       "drawTime": "10:00",
       "animalNum": "43",
       "animalName": "Mariposa"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "10:00",
+      "animalNum": "32",
+      "animalName": "Ardilla"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "10:00",
+      "animalNum": "65",
+      "animalName": "Araña"
+    },
+    {
+      "lotteryId": "tropi_gana",
+      "drawTime": "10:00",
+      "animalNum": "11",
+      "animalName": "Gato"
     }
   ]
 }
