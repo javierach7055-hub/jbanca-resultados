@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T13:02:35.952Z",
+  "updatedAt": "2027-01-02T13:04:38.825Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -52,6 +52,30 @@
     },
     {
       "lotteryId": "lotto_rd",
+      "drawTime": "09:00",
+      "animalNum": "01",
+      "animalName": "Carnero"
+    },
+    {
+      "lotteryId": "lotto_activo",
+      "drawTime": "09:00",
+      "animalNum": "23",
+      "animalName": "Cebra"
+    },
+    {
+      "lotteryId": "guacharo_activo",
+      "drawTime": "09:00",
+      "animalNum": "31",
+      "animalName": "Lapa"
+    },
+    {
+      "lotteryId": "condor_gana",
+      "drawTime": "09:00",
+      "animalNum": "34",
+      "animalName": "Venado"
+    },
+    {
+      "lotteryId": "tropi_gana",
       "drawTime": "09:00",
       "animalNum": "01",
       "animalName": "Carnero"
