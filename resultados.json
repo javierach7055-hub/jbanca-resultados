@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027-01-02T13:06:48.238Z",
+  "updatedAt": "2027-01-02T13:08:44.794Z",
   "results": [
     {
       "lotteryId": "guacharo_activo",
@@ -103,6 +103,12 @@
       "drawTime": "09:00",
       "animalNum": "35",
       "animalName": "PARCHITA"
+    },
+    {
+      "lotteryId": "chance_animalitos",
+      "drawTime": "09:00",
+      "animalNum": "05",
+      "animalName": "Leon"
     }
   ]
 }
